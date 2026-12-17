@@ -1,0 +1,302 @@
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The Articulators",
+          "textSize": "heading-one"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "We have discussed a simplified phonological model based on the five parameters. You will note that perhaps unsatisfactorily, handshape categories seem based on "
+        },
+        {
+          "text": "articulatory features",
+          "underline": true
+        },
+        {
+          "text": ", while descriptions of movement and orientation are often based on "
+        },
+        {
+          "text": "perceptual features",
+          "underline": true
+        },
+        {
+          "text": ". We will remedy this by describing each articulator individually, working our way down from the shoulder to the fingertips. The articulators closest to the signer's body (e.g. the shoulders) are more "
+        },
+        {
+          "text": "proximal",
+          "bold": true
+        },
+        {
+          "text": " and the articulators further away (e.g. the joints of the fingers) are more "
+        },
+        {
+          "text": "distal",
+          "bold": true
+        },
+        {
+          "text": ". For example, the wrist is distal compared to the elbow, and the shoulder is proximal compared to the elbow."
+        },
+        {
+          "text": "\n\nThe Shoulder and Humerus\n",
+          "textSize": "heading-one"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The shoulder and humerus have three planes of movement: "
+        },
+        {
+          "text": "extension",
+          "bold": true
+        },
+        {
+          "text": " and "
+        },
+        {
+          "text": "flexion",
+          "bold": true
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "abduction",
+          "bold": true
+        },
+        {
+          "text": " and "
+        },
+        {
+          "text": "adduction",
+          "bold": true
+        },
+        {
+          "text": "; and "
+        },
+        {
+          "text": "internal rotation",
+          "bold": true
+        },
+        {
+          "text": " and "
+        },
+        {
+          "text": "external rotation",
+          "bold": true
+        },
+        {
+          "text": ". From a neutral, upright posture, with one's hands resting at one’s sides, extension would move one’s arm behind oneself. An example of an ASL sign which makes use of shoulder extension is SET-RECORD. Flexion is the opposite, and it moves our upper arm forward from rest. An example from ASL is RAISE-UP.  "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Abduction",
+          "bold": true
+        },
+        {
+          "text": " brings the upper arm away from the body, and "
+        },
+        {
+          "text": "adduction",
+          "bold": true
+        },
+        {
+          "text": " brings the upper arm toward the body. An example of an ASL sign that uses abduction is TABLE. An example of an ASL sign that uses adduction is CRACKER."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Finally, "
+        },
+        {
+          "text": "internal rotation",
+          "bold": true
+        },
+        {
+          "text": " goes toward the body, and "
+        },
+        {
+          "text": "external rotation",
+          "bold": true
+        },
+        {
+          "text": " goes away from the body. This rotation affects the whole arm and is not to be confused with pronation and supination which happens at a more distal articulator. An example of internal rotation can be found in the ASL sign CRACKER, and an example external rotation in the ASL sign OPEN."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The Elbow and Forearm",
+          "textSize": "heading-one"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The elbow and forearm have two planes of movement: "
+        },
+        {
+          "text": "flexion-extension",
+          "bold": true
+        },
+        {
+          "text": " and "
+        },
+        {
+          "text": "pronation-supination",
+          "bold": true
+        },
+        {
+          "text": ". Extending one's elbow forms a roughly 180 degree angle, while flexion decreases this angle. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "An example of elbow flexion is in the sign MORNING. An example of elbow extension is in the sign ALL-WAY. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Pronation involves rotation such that the palms face down. Supination is the opposite, it brings the palms face up. In the ASL DIE, the dominant hand supinates while the non-dominant hand pronates."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "\nThe Wrist\n",
+          "textSize": "heading-one"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The wrist can be "
+        },
+        {
+          "text": "extended",
+          "bold": true
+        },
+        {
+          "text": " (which looks like a neutral, flat wrist), "
+        },
+        {
+          "text": "hyperextended",
+          "bold": true
+        },
+        {
+          "text": ", or "
+        },
+        {
+          "text": "flexed",
+          "bold": true
+        },
+        {
+          "text": ". In TABLE, the wrist is extended. In RAIN, the wrist flexes repeatedly. In CHEESE, the wrist is hyperextended. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The wrist can also move side-to-side with "
+        },
+        {
+          "text": "ulnar deviation",
+          "bold": true
+        },
+        {
+          "text": " (moving in the direction of the pinky) and radial deviation (moving in the direction of the thumb). The ASL interjection i(hi) involves alternating radial and ulnar deviation."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "\n\n\n\n"
+        }
+      ]
+    }
+  ],
+  "title": "Phonetics 1: Articulatory movements from the shoulder to the wrist",
+  "autogenerate": {
+    "enabled": false,
+    "type": "custom"
+  },
+  "slug": "phonetics-1-articulatory-movements-from-the",
+  "created_at": "2026-12-17T20:24:08.799Z",
+  "created_by": "ehartz01",
+  "updated_at": "2026-12-17T20:24:08.799Z",
+  "updated_by": "ehartz01"
+}
