@@ -61,6 +61,16 @@
       ]
     },
     {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/01-hand-geography.png",
+      "caption": "Figure 1. Geography of the hand: bones (blue and grey) and joints (orange) with the abbreviations used in annotation. Fingers are numbered 1 (index) to 4 (pinky); Ø is the thumb. Adapted from Johnson & Liddell (2011).",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "children": [
         {
@@ -193,6 +203,16 @@
       ]
     },
     {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/02-mcp-flexion.png",
+      "caption": "Figure 2. The six flexion–extension values of the mcp joint, shown as the proximal phalange (p) moving on the metacarpal (mc). Degree values are rough midpoints. Adapted from Johnson & Liddell (2011), with values from Eaton (2007).",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "children": [
         {
@@ -205,16 +225,6 @@
       "children": [
         {
           "text": "Underlined values indicate that the joint is partially obscured, and if the joint is fully obscured in the image, a (?) is used"
-        }
-      ]
-    },
-    {
-      "type": "image",
-      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/01-hand-geography.png",
-      "caption": "test caption",
-      "children": [
-        {
-          "text": ""
         }
       ]
     },
@@ -241,6 +251,651 @@
           "text": ""
         }
       ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "The pip and dip joints"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The pip and dip use four of the same symbols. These joints do not normally hyperextend, so there is no "
+        },
+        {
+          "text": "h",
+          "bold": true
+        },
+        {
+          "text": " or "
+        },
+        {
+          "text": "H",
+          "bold": true
+        },
+        {
+          "text": " for them. Johnson & Liddell (2011) give these approximate midpoints:"
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "E",
+              "bold": true
+            },
+            {
+              "text": " (fully extended): pip 0°, dip 0°"
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "e",
+              "bold": true
+            },
+            {
+              "text": " (partially extended): pip +30°, dip +10°"
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "f",
+              "bold": true
+            },
+            {
+              "text": " (partially flexed): pip +60°, dip +20°"
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "F",
+              "bold": true
+            },
+            {
+              "text": " (fully flexed): pip +90° to +100°, dip +45° to +80°. The exact values for F depend on how flexed the more proximal joints are."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/03-pip-dip-flexion.png",
+      "caption": "Figure 3. The four flexion–extension values of the pip and dip, with the mcp held fully extended. Angles are the midpoints above. Drawn from Johnson & Liddell (2011), Table 1.",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Each finger is written as its number followed by the values for its mcp, pip and dip, in that order. For example, "
+        },
+        {
+          "text": "1EEE",
+          "bold": true
+        },
+        {
+          "text": " is an index finger fully extended at all three joints. The right hand of CAN'T is "
+        },
+        {
+          "text": "1EEE 2FFF 3FFF 4FFF",
+          "bold": true
+        },
+        {
+          "text": ": the index finger is extended and the other three fingers are fully flexed."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The dip is not fully independent of the pip: most people cannot flex the dip while the pip stays extended. The dip can, however, be extended while the pip is flexed, for example when the fingertip presses against the thumb or palm, so both joints are annotated."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "Spreading: abduction and adduction"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The fingers can also be spread apart ("
+        },
+        {
+          "text": "abducted",
+          "bold": true
+        },
+        {
+          "text": ") or drawn together ("
+        },
+        {
+          "text": "adducted",
+          "bold": true
+        },
+        {
+          "text": ") at the mcp. Johnson & Liddell (2011) distinguish three degrees. The value is written between each pair of adjacent fingers (1–2, 2–3 and 3–4), because the pairs can differ:"
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "=",
+              "bold": true
+            },
+            {
+              "text": " adducted: the fingers are drawn together and may touch at the proximal phalanges."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "<",
+              "bold": true
+            },
+            {
+              "text": " neutral: the relaxed position, with the fingers slightly apart."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "⟨",
+              "bold": true
+            },
+            {
+              "text": " abducted: the fingers are spread wide by muscular effort."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/04-finger-spreading.png",
+      "caption": "Figure 4. The three degrees of finger spreading, with the notation for each. The last panel shows the pairs differing, as in LETTER-B. Adapted from Johnson & Liddell (2011).",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "For example, LETTER-B is often "
+        },
+        {
+          "text": "1EEE=2EEE=3EEE<4EEE",
+          "bold": true
+        },
+        {
+          "text": ": fingers 1, 2 and 3 are together, but the pinky is slightly apart."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "Crossing (hyperadduction)"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Crossed fingers are treated as an extreme form of adduction, called "
+        },
+        {
+          "text": "hyperadduction",
+          "bold": true
+        },
+        {
+          "text": ". The more extended finger moves over the back of its more flexed neighbour, so which finger is on top follows from how flexed each one is. Crossing is written in the same slot as spreading, as in "
+        },
+        {
+          "text": "1EEEx2hee",
+          "bold": true
+        },
+        {
+          "text": " for LETTER-R:"
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "x−",
+              "bold": true
+            },
+            {
+              "text": " slightly crossed: a slight crossing that bunches the fingers together, with contact."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "x",
+              "bold": true
+            },
+            {
+              "text": " crossed: the more extended finger lies on the back of the other finger and touches it."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "⊠",
+              "bold": true
+            },
+            {
+              "text": " crossed without contact: the same position, but the fingers do not touch."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "x+",
+              "bold": true
+            },
+            {
+              "text": " ultracrossed: the finger crosses past the back of the other and touches its radial (thumb) side."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/05-finger-crossing.png",
+      "caption": "Figure 5. The seven forms of abduction, adduction and hyperadduction, seen from the fingertips of fingers 1 and 2. Orange dots mark finger-to-finger contact. Drawn from Johnson & Liddell (2011), Table 6.",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "The thumb"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The thumb has only two phalanges, "
+        },
+        {
+          "text": "p",
+          "bold": true
+        },
+        {
+          "text": " and "
+        },
+        {
+          "text": "d",
+          "bold": true
+        },
+        {
+          "text": ", joined by a dip. Its mcp joins p to the metacarpal, and the metacarpal joins the wrist at the carpometacarpal joint ("
+        },
+        {
+          "text": "cm",
+          "bold": true
+        },
+        {
+          "text": "). The cm is a saddle joint that moves in more than one plane, so the thumb is annotated with four values, written before the fingers: cm rotation (opposition), cm abduction, mcp flexion and dip flexion (Johnson & Liddell 2012)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-three",
+      "children": [
+        {
+          "text": "Opposition"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Rotation at the cm puts the thumb in one of three positions:"
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "L",
+              "bold": true
+            },
+            {
+              "text": " lateral: the thumb is pulled back (retroposed) into the plane of the palm, out to the side."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "U",
+              "bold": true
+            },
+            {
+              "text": " unopposed: the relaxed position, slightly in front of the plane of the palm."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "O",
+              "bold": true
+            },
+            {
+              "text": " opposed: the thumb is rotated across the front of the palm, so that its pad faces the pads of the fingers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/06-thumb-opposition-3d.png",
+      "caption": "Figure 6. The three opposition positions, drawn in depth from the palm side. The grey strip is the thumb's shadow on the plane of the palm: in L the thumb lies on it, in U and O it sits in front of it. Adapted from Johnson & Liddell (2012).",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/07-thumb-opposition-tips.png",
+      "caption": "Figure 7. The same three positions seen from the fingertips, showing where the thumb metacarpal sits relative to the metacarpals of the fingers. Adapted from Johnson & Liddell (2012).",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-three",
+      "children": [
+        {
+          "text": "Abduction"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "In any of these positions, the thumb metacarpal can also be abducted ("
+        },
+        {
+          "text": "⟨",
+          "bold": true
+        },
+        {
+          "text": "), neutral ("
+        },
+        {
+          "text": "<",
+          "bold": true
+        },
+        {
+          "text": ") or adducted ("
+        },
+        {
+          "text": "=",
+          "bold": true
+        },
+        {
+          "text": "), using the same symbols as the fingers. The angles differ by position: ⟨ is about 45° when opposed and 60° when retroposed; < is about 22° when opposed and 35° when retroposed; = is contact or near contact with the hand."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/08-thumb-abduction.png",
+      "caption": "Figure 8. The three degrees of thumb abduction, drawn at the retroposed angles. Drawn from Johnson & Liddell (2012), Tables 2 and 3.",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-three",
+      "children": [
+        {
+          "text": "Flexion and extension of the thumb joints"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The thumb's mcp and dip are hinge joints, like the finger joints, and take the same symbols "
+        },
+        {
+          "text": "H",
+          "bold": true
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "E",
+          "bold": true
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "e",
+          "bold": true
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "f",
+          "bold": true
+        },
+        {
+          "text": " and "
+        },
+        {
+          "text": "F",
+          "bold": true
+        },
+        {
+          "text": ". Each joint is annotated separately. Johnson & Liddell (2012) do not give degree values for the thumb, so the angles in Figure 9 are only illustrative."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/09-thumb-joint-flexion.png",
+      "caption": "Figure 9. Flexion and extension of the thumb joints. Top: the mcp takes each value while the dip stays extended. Bottom: the dip takes each value while the mcp stays extended. Drawn from Johnson & Liddell (2012), Table 4.",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Putting it all together, GALLAUDET begins with "
+        },
+        {
+          "text": "O⟨EH 1Eee=2FFE=3FFE=4FFE",
+          "bold": true
+        },
+        {
+          "text": ": the thumb is opposed and abducted, with the mcp fully extended and the dip hyperextended, followed by the four fingers, which are all adducted."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "References"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Eaton, Charles. 2007. Electronic Textbook of Hand Surgery."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Johnson, Robert E., and Scott K. Liddell. 2011. Toward a phonetic representation of hand configuration: The fingers. Sign Language Studies 12(1): 5–45. https://doi.org/10.1353/sls.2011.0013"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Johnson, Robert E., and Scott K. Liddell. 2012. Toward a phonetic representation of hand configuration: The thumb. Sign Language Studies 12(2): 316–333. https://doi.org/10.1353/sls.2011.0020"
+        }
+      ]
     }
   ],
   "title": "Phonetics 2: The Hands",
@@ -251,6 +906,6 @@
   "slug": "phonetics-2-the-hands",
   "created_at": "2026-12-17T21:42:07.004Z",
   "created_by": "ehartz01",
-  "updated_at": "2026-12-17T22:03:58.428Z",
+  "updated_at": "2026-12-17T22:05:20.000Z",
   "updated_by": "ehartz01"
 }
