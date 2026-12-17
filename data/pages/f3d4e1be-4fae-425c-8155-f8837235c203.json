@@ -1,0 +1,180 @@
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "This project was motivated by a general lack of resources for instructors teaching introductory courses to linguistics who want to include more up-to-date material on sign language phonetics and phonology."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Traditionally, "
+        },
+        {
+          "text": "phonetics",
+          "bold": true
+        },
+        {
+          "text": " is broadly broken down into "
+        },
+        {
+          "text": "acoustic phonetics",
+          "bold": true
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "articulatory phonetics",
+          "bold": true
+        },
+        {
+          "text": ", and "
+        },
+        {
+          "text": "auditory or perceptual phonetics",
+          "bold": true
+        },
+        {
+          "text": ". While acoustic phonetics deals with the physical properties of sound waves produced by a speaker, articulatory phonetics focuses on the movements and positionings of the "
+        },
+        {
+          "text": "articulators",
+          "bold": true
+        },
+        {
+          "text": ". In the case of spoken languages, these include the parts of the vocal tract– the lips, teeth, tongue, velum, etc). Auditory phonetics focuses on how speech sounds are heard and processed by the ear, the auditory nerve, and the brain."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Of course, sound is not the only "
+        },
+        {
+          "text": "medium",
+          "bold": true
+        },
+        {
+          "text": " through which language is transmitted. In contrast, visual sign languages are perceived through light, and produced with different articulators: the hands, the arms, the shoulders, the torso, the head, face, and more. They are received via the eyes. This site will focus on the articulatory phonetics of sign languages."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Tactile sign languages",
+          "bold": true
+        },
+        {
+          "text": ", language varieties used by Deaf-Blind communities, share many of their articulators with visual sign languages, but are perceived through tactile perception, i.e. through touch."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Phonetics",
+          "bold": true
+        },
+        {
+          "text": " therefore deals with the physical and anatomical properties of linguistic signals, regardless of the medium or modality (spoken or signed, oral-aural, visual-manual, or manual-tactile). In contrast, "
+        },
+        {
+          "text": "phonology",
+          "bold": true
+        },
+        {
+          "text": " deals with how languages “chop up” these continuous signals into discrete categories. We call these discrete categories "
+        },
+        {
+          "text": "phonemes",
+          "bold": true
+        },
+        {
+          "text": ": the units that are by themselves meaningless, and which we rearrange and combine into meaningful units: "
+        },
+        {
+          "text": "morphemes",
+          "bold": true
+        },
+        {
+          "text": ". One of the key differences between sign languages and spoken languages is that these basic units can occur "
+        },
+        {
+          "text": "simultaneously",
+          "bold": true
+        },
+        {
+          "text": " rather than "
+        },
+        {
+          "text": "sequentially",
+          "bold": true
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "title": "Introduction",
+  "parent": "22a6e505-4e6c-4cab-8d8e-588d9deca87a",
+  "autogenerate": {
+    "enabled": false,
+    "type": "custom"
+  },
+  "slug": "introduction",
+  "created_at": "2026-12-17T18:57:03.833Z",
+  "created_by": "ehartz01",
+  "updated_at": "2026-12-17T18:57:03.833Z",
+  "updated_by": "ehartz01"
+}
