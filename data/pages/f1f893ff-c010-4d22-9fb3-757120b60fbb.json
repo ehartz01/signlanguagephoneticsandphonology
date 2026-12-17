@@ -833,6 +833,40 @@
       "type": "heading-two",
       "children": [
         {
+          "text": "Exercise"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Give a full annotation of the handshape in the photo below. Start with the thumb (cm rotation, cm abduction, mcp and dip), then give fingers 1–4 with the values for their mcp, pip and dip, and the abduction, adduction or crossing value between each pair of adjacent fingers. Underline any value for a partially obscured joint, and use (?) for a joint you cannot see."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/10-exercise-handshape.jpg",
+      "caption": "Exercise: annotate this handshape.",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
           "text": "References"
         }
       ]
