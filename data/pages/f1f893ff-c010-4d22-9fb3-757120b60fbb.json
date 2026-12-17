@@ -830,6 +830,222 @@
       ]
     },
     {
+      "type": "heading-three",
+      "children": [
+        {
+          "text": "Thumb-finger contact"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The thumb often touches one or more of the fingers, and which surfaces touch is distinctive. Johnson & Liddell (2012) describe this contact with a short code, written after the thumb's values and before the fingers. The code says which surface of which thumb bone touches which surface of which bone of which finger:"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "[surface][bone]Ø / [surface][bone][finger number]",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Surfaces: "
+            },
+            {
+              "text": "t",
+              "bold": true
+            },
+            {
+              "text": " tip, "
+            },
+            {
+              "text": "f",
+              "bold": true
+            },
+            {
+              "text": " friction surface (the pad side), "
+            },
+            {
+              "text": "b",
+              "bold": true
+            },
+            {
+              "text": " back (the nail side), "
+            },
+            {
+              "text": "r",
+              "bold": true
+            },
+            {
+              "text": " radial side (toward the thumb), "
+            },
+            {
+              "text": "u",
+              "bold": true
+            },
+            {
+              "text": " ulnar side (toward the pinky)."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Bones: "
+            },
+            {
+              "text": "d",
+              "bold": true
+            },
+            {
+              "text": " distal, "
+            },
+            {
+              "text": "m",
+              "bold": true
+            },
+            {
+              "text": " medial, "
+            },
+            {
+              "text": "p",
+              "bold": true
+            },
+            {
+              "text": " proximal. The thumb has only d and p."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Fingers: 1 to 4. When the thumb touches more than one finger, list them all, e.g. 12 for fingers 1 and 2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/11-thumb-finger-contact.png",
+      "caption": "Figure 10. The surfaces used in contact codes, and how to read one. After Johnson & Liddell (2012), Figures 9 and 10.",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Examples from Johnson & Liddell (2012):"
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "fdØ/fd1",
+              "bold": true
+            },
+            {
+              "text": " (PREACH): the thumb pad touches the pad of the index fingertip."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "tdØ/td1",
+              "bold": true
+            },
+            {
+              "text": " (EXACT): the tip of the thumb touches the tip of the index finger."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "fdØ/rm1",
+              "bold": true
+            },
+            {
+              "text": " (NINETEEN): the thumb pad touches the radial side of the index finger's medial phalange."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "bdØ/um1",
+              "bold": true
+            },
+            {
+              "text": " (LETTER-T in Libras): the back of the thumb's distal phalange touches the ulnar side of the index finger's medial phalange."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "fdØ/fd12",
+              "bold": true
+            },
+            {
+              "text": " (NONE): the thumb pad touches the pads of fingers 1 and 2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "A full annotation therefore runs in this order: thumb configuration, thumb-finger contact, then the four fingers. For example, the first handshape of PREACH is "
+        },
+        {
+          "text": "O⟨ee fdØ/fd1 1ffE<2eee=3eee=4eee",
+          "bold": true
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "heading-two",
       "children": [
         {
@@ -841,7 +1057,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Give a full annotation of the handshape in the photo below. Start with the thumb (cm rotation, cm abduction, mcp and dip), then give fingers 1–4 with the values for their mcp, pip and dip, and the abduction, adduction or crossing value between each pair of adjacent fingers. Underline any value for a partially obscured joint, and use (?) for a joint you cannot see."
+          "text": "Give a full annotation of the handshape in the photo below. Start with the thumb (cm rotation, cm abduction, mcp and dip) and any thumb-finger contact, then give fingers 1–4 with the values for their mcp, pip and dip, and the abduction, adduction or crossing value between each pair of adjacent fingers. Underline any value for a partially obscured joint, and use (?) for a joint you cannot see."
         }
       ]
     },
