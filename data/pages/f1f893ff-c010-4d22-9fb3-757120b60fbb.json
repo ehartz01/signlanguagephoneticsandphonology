@@ -1026,14 +1026,24 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "A full annotation therefore runs in this order: thumb configuration, thumb-finger contact, then the four fingers. For example, the first handshape of PREACH is "
+          "text": "A full annotation therefore runs in this order: thumb configuration, thumb-finger contact, then the four fingers. The handshape in Figure 9 is "
         },
         {
-          "text": "O⟨ee fdØ/fd1 1ffE<2eee=3eee=4eee",
+          "text": "O<ee fdØ/fd1 1fFe<2EEE⟨3EEE⟨4EEE",
           "bold": true
         },
         {
-          "text": "."
+          "text": ". The thumb is opposed with neutral abduction, and both of its joints are partially extended. The pad of its distal phalange touches the pad of the index fingertip. The index finger is partially flexed at the mcp, fully flexed at the pip and partially extended at the dip. Fingers 2, 3 and 4 are fully extended and spread apart."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/12-example-thumb-index-contact.jpg",
+      "caption": "Figure 9. O<ee fdØ/fd1 1fFe<2EEE⟨3EEE⟨4EEE",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
