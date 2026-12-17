@@ -555,7 +555,7 @@
     {
       "type": "image",
       "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/05-finger-crossing-fingers.png",
-      "caption": "Figure 5. The seven forms of abduction, adduction and hyperadduction, shown on fingers 1 and 2 from the back of a right hand. Orange dots mark finger-to-finger contact. Drawn from Johnson & Liddell (2011), Table 6.",
+      "caption": "Figure 4. The seven forms of abduction, adduction and hyperadduction, shown on fingers 1 and 2 from the back of a right hand. Orange dots mark finger-to-finger contact. Drawn from Johnson & Liddell (2011), Table 6.",
       "children": [
         {
           "text": ""
@@ -675,7 +675,7 @@
     {
       "type": "image",
       "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/06-thumb-opposition-3d.png",
-      "caption": "Figure 6. The three opposition positions, drawn in depth from the palm side. The grey strip is the thumb's shadow on the plane of the palm: in L the thumb lies on it, in U and O it sits in front of it. Adapted from Johnson & Liddell (2012).",
+      "caption": "Figure 5. The three opposition positions, drawn in depth from the palm side. The grey strip is the thumb's shadow on the plane of the palm: in L the thumb lies on it, in U and O it sits in front of it. Adapted from Johnson & Liddell (2012).",
       "children": [
         {
           "text": ""
@@ -730,7 +730,7 @@
     {
       "type": "image",
       "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/08-thumb-abduction.png",
-      "caption": "Figure 8. The three degrees of thumb abduction, drawn at the retroposed angles. Drawn from Johnson & Liddell (2012), Tables 2 and 3.",
+      "caption": "Figure 6. The three degrees of thumb abduction, drawn at the retroposed angles. Drawn from Johnson & Liddell (2012), Tables 2 and 3.",
       "children": [
         {
           "text": ""
@@ -792,14 +792,14 @@
           "bold": true
         },
         {
-          "text": ". Each joint is annotated separately. Johnson & Liddell (2012) do not give degree values for the thumb, so the angles in Figure 9 are only illustrative."
+          "text": ". Each joint is annotated separately. Johnson & Liddell (2012) do not give degree values for the thumb, so the angles in Figure 7 are only illustrative."
         }
       ]
     },
     {
       "type": "image",
       "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/09-thumb-joint-flexion.png",
-      "caption": "Figure 9. Flexion and extension of the thumb joints. Top: the mcp takes each value while the dip stays extended. Bottom: the dip takes each value while the mcp stays extended. Drawn from Johnson & Liddell (2012), Table 4.",
+      "caption": "Figure 7. Flexion and extension of the thumb joints. Top: the mcp takes each value while the dip stays extended. Bottom: the dip takes each value while the mcp stays extended. Drawn from Johnson & Liddell (2012), Table 4.",
       "children": [
         {
           "text": ""
@@ -942,7 +942,7 @@
     {
       "type": "image",
       "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/11-thumb-finger-contact.png",
-      "caption": "Figure 10. The surfaces used in contact codes, and how to read one. After Johnson & Liddell (2012), Figures 9 and 10.",
+      "caption": "Figure 8. The surfaces used in contact codes, and how to read one. After Johnson & Liddell (2012), Figures 9 and 10.",
       "children": [
         {
           "text": ""
