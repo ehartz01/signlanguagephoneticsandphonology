@@ -224,23 +224,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Underlined values indicate that the joint is partially obscured, and if the joint is fully obscured in the image, a (?) is used"
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "."
+          "text": "Underlined values indicate that the joint is partially obscured, and if the joint is fully obscured in the image, a (?) is used."
         }
       ]
     },
