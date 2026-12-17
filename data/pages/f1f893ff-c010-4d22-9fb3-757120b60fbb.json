@@ -1,0 +1,222 @@
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Sign language phonologists have debated whether or not featural representations handshapes are necessary for phonological models of sign languages. However, at the phonetic level, we know they absolutely can be broken down into features based on the anatomy of the hand.  Liddell & Johnson (2011) describe a system for detailed phonetic annotation of handshape, which we will learn here."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "First, we need to understand a little about the anatomy of the hand. The index, middle, ring, and pinky fingers have a metacarpal ("
+        },
+        {
+          "text": "mc",
+          "bold": true
+        },
+        {
+          "text": ") bone and three phalanges (sg. phalange or phalanx) which are notated "
+        },
+        {
+          "text": "p",
+          "bold": true
+        },
+        {
+          "text": " (proximal phalange, i.e. closer to the palm), "
+        },
+        {
+          "text": "m",
+          "bold": true
+        },
+        {
+          "text": " (medial phalange, in the middle), and "
+        },
+        {
+          "text": "d",
+          "bold": true
+        },
+        {
+          "text": " (distal phalange, furthest away). "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "There is also the metacarpo-phalangeal joint ("
+        },
+        {
+          "text": "mcp",
+          "bold": true
+        },
+        {
+          "text": ") which joins mc to p, and proximal interphalangeal joint ("
+        },
+        {
+          "text": "pip",
+          "bold": true
+        },
+        {
+          "text": ") which joints p to m, and a distal interphalangeal joint ("
+        },
+        {
+          "text": "dip",
+          "bold": true
+        },
+        {
+          "text": ") which joins m to d."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "These joints, the mcp, pip, and dip, can "
+        },
+        {
+          "text": "flex",
+          "bold": true
+        },
+        {
+          "text": ", "
+        },
+        {
+          "text": "extend",
+          "bold": true
+        },
+        {
+          "text": ", or "
+        },
+        {
+          "text": "hyperextend",
+          "bold": true
+        },
+        {
+          "text": ". So, we need to annotate the angle of the flexion/extension of these three joints to start to capture the components which form a handshape. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "For the mcp, Liddell & Johnson (2011) call 0 degrees full extended ("
+        },
+        {
+          "text": "E",
+          "bold": true
+        },
+        {
+          "text": "), up to 30 degrees partially extended ("
+        },
+        {
+          "text": "e",
+          "bold": true
+        },
+        {
+          "text": "), up to 60 degrees partially flexed ("
+        },
+        {
+          "text": "f",
+          "bold": true
+        },
+        {
+          "text": ") and 90 degrees fully flexed ("
+        },
+        {
+          "text": "F",
+          "bold": true
+        },
+        {
+          "text": "). -23 is partially hyperextended ("
+        },
+        {
+          "text": "h",
+          "bold": true
+        },
+        {
+          "text": ") and -45 is fully hyperextended ("
+        },
+        {
+          "text": "H",
+          "bold": true
+        },
+        {
+          "text": "). "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Underlined values indicate that the joint is partially obscured, and if the joint is fully obscured in the image, a (?) is used."
+        }
+      ]
+    }
+  ],
+  "title": "Phonetics 2: The Hands",
+  "autogenerate": {
+    "enabled": false,
+    "type": "custom"
+  },
+  "slug": "phonetics-2-the-hands",
+  "created_at": "2026-12-17T21:42:07.004Z",
+  "created_by": "ehartz01",
+  "updated_at": "2026-12-17T21:42:07.004Z",
+  "updated_by": "ehartz01"
+}
