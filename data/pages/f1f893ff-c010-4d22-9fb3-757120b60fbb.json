@@ -1091,14 +1091,6 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "Eaton, Charles. 2007. Electronic Textbook of Hand Surgery."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
           "text": "Johnson, Robert E., and Scott K. Liddell. 2011. Toward a phonetic representation of hand configuration: The fingers. Sign Language Studies 12(1): 5–45. https://doi.org/10.1353/sls.2011.0013"
         }
       ]
@@ -1120,6 +1112,6 @@
   "slug": "phonetics-2-the-hands",
   "created_at": "2026-12-17T21:42:07.004Z",
   "created_by": "ehartz01",
-  "updated_at": "2026-12-17T22:20:38.769Z",
+  "updated_at": "2026-12-17T22:42:15.569Z",
   "updated_by": "ehartz01"
 }
