@@ -159,6 +159,16 @@
       ]
     },
     {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/parameters/five-parameters.png",
+      "caption": "The five parameters of a sign: handshape, palm orientation, location, movement and nonmanual markers, shown with LANGUAGE in Egyptian Sign Language.",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "children": [
         {
