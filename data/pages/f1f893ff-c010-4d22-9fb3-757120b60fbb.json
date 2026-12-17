@@ -313,7 +313,7 @@
               "bold": true
             },
             {
-              "text": " (fully flexed): pip +90° to +100°, dip +45° to +80°. The exact values for F depend on how flexed the more proximal joints are."
+              "text": " (fully flexed): pip +90° to +100°, dip +45° to +80°. "
             }
           ]
         }
@@ -340,7 +340,7 @@
           "bold": true
         },
         {
-          "text": " is an index finger fully extended at all three joints. The right hand of CAN'T is "
+          "text": " is an index finger fully extended at all three joints. The right hand of CANNOT is "
         },
         {
           "text": "1EEE 2FFF 3FFF 4FFF",
@@ -443,16 +443,6 @@
               "text": " abducted: the fingers are spread wide by muscular effort."
             }
           ]
-        }
-      ]
-    },
-    {
-      "type": "image",
-      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/04-finger-spreading.png",
-      "caption": "Figure 4. The three degrees of finger spreading, with the notation for each. The last panel shows the pairs differing, as in LETTER-B. Adapted from Johnson & Liddell (2011).",
-      "children": [
-        {
-          "text": ""
         }
       ]
     },
@@ -693,16 +683,6 @@
       ]
     },
     {
-      "type": "image",
-      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/hands/07-thumb-opposition-tips.png",
-      "caption": "Figure 7. The same three positions seen from the fingertips, showing where the thumb metacarpal sits relative to the metacarpals of the fingers. Adapted from Johnson & Liddell (2012).",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
       "type": "paragraph",
       "children": [
         {
@@ -890,6 +870,6 @@
   "slug": "phonetics-2-the-hands",
   "created_at": "2026-12-17T21:42:07.004Z",
   "created_by": "ehartz01",
-  "updated_at": "2026-12-17T22:05:20.000Z",
+  "updated_at": "2026-12-17T22:20:38.769Z",
   "updated_by": "ehartz01"
 }
