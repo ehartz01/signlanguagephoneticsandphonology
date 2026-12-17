@@ -1,0 +1,203 @@
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "In 1965, Stokoe, Casterline, and Croneberg published "
+        },
+        {
+          "text": "A Dictionary of American Sign Language on Linguistic Principle",
+          "italic": true
+        },
+        {
+          "text": " (DASL). This pioneering work was the first to attempt to describe the phonology of ASL. "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Stokoe coined new terms to describe sign language phonology which never quite caught on in the field: cherology (from Greek "
+        },
+        {
+          "text": "cheros",
+          "italic": true
+        },
+        {
+          "text": " 'hand'),  tab ('tabula' or sign location'), dez ('designator' or handshape and orientation), and sig ('signation' for movement). "
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The DASL contained no images, only ASL signs transcribed in Stokoe notation along with definitions."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Later on, linguists argued for 'facing' also known as 'palm orientation' to be separated from handshape as its own parameter, as well as "
+        },
+        {
+          "text": "non-manual features",
+          "bold": true
+        },
+        {
+          "text": ", such as facial expression and head and torso movement."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "In introductory material, thus we normally teach the five parameters: "
+        }
+      ]
+    },
+    {
+      "type": "numbered-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Handshape",
+              "bold": true
+            },
+            {
+              "text": ": the shape formed by the configuration of the joints of the fingers and thumb"
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Orientation",
+              "bold": true
+            },
+            {
+              "text": ": the direction the hand faces (defined by palm orientation and extended finger direction)"
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Location",
+              "bold": true
+            },
+            {
+              "text": ": where is the sign produced relative to the body (e.g. on the ipsilateral cheek, on the wrist, in low neutral space)"
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Movement",
+              "bold": true
+            },
+            {
+              "text": " (what is the direction and manner of movement? which joints move?)"
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Nonmanuals",
+              "bold": true
+            },
+            {
+              "text": " (e.g. Are the eyebrows raised or furrowed? Does the nose wrinkle? Smiling or frowning? Nodding or shaking one's head? Shifting one's torso to the side.)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "We know that these five parameters are phonological in a given sign language, because we can find "
+        },
+        {
+          "text": "minimal pairs",
+          "bold": true
+        },
+        {
+          "text": ". Minimal pairs are two signs who share all but one parameter and differ in meaning."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    }
+  ],
+  "title": "A Simplified Phonological Mode: The 5 Parameters",
+  "autogenerate": {
+    "enabled": false,
+    "type": "custom"
+  },
+  "slug": "a-simplified-phonological-mode-the-5-paramet",
+  "created_at": "2026-12-17T19:32:02.061Z",
+  "created_by": "ehartz01",
+  "updated_at": "2026-12-17T19:32:02.061Z",
+  "updated_by": "ehartz01"
+}
