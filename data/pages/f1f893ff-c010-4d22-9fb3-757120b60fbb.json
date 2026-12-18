@@ -626,10 +626,11 @@
       ]
     },
     {
-      "type": "heading-three",
+      "type": "paragraph",
       "children": [
         {
-          "text": "Opposition"
+          "text": "Opposition",
+          "bold": true
         }
       ]
     },
@@ -701,10 +702,11 @@
       ]
     },
     {
-      "type": "heading-three",
+      "type": "paragraph",
       "children": [
         {
-          "text": "Abduction"
+          "text": "Abduction",
+          "bold": true
         }
       ]
     },
@@ -756,10 +758,11 @@
       ]
     },
     {
-      "type": "heading-three",
+      "type": "paragraph",
       "children": [
         {
-          "text": "Flexion and extension of the thumb joints"
+          "text": "Flexion and extension of the thumb joints",
+          "bold": true
         }
       ]
     },
@@ -840,10 +843,11 @@
       ]
     },
     {
-      "type": "heading-three",
+      "type": "paragraph",
       "children": [
         {
-          "text": "Thumb-finger contact"
+          "text": "Thumb-finger contact",
+          "bold": true
         }
       ]
     },

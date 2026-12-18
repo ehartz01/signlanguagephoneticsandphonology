@@ -77,10 +77,11 @@
       ]
     },
     {
-      "type": "heading-three",
+      "type": "paragraph",
       "children": [
         {
-          "text": "Coordinate systems"
+          "text": "Coordinate systems",
+          "bold": true
         }
       ]
     },
@@ -118,10 +119,11 @@
       ]
     },
     {
-      "type": "heading-three",
+      "type": "paragraph",
       "children": [
         {
-          "text": "Anatomical planes"
+          "text": "Anatomical planes",
+          "bold": true
         }
       ]
     },
@@ -200,10 +202,11 @@
       ]
     },
     {
-      "type": "heading-three",
+      "type": "paragraph",
       "children": [
         {
-          "text": "Comparing the two"
+          "text": "Comparing the two",
+          "bold": true
         }
       ]
     },
