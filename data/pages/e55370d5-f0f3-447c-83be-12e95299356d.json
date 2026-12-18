@@ -4,14 +4,14 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The face, head, shoulders and torso also carry linguistic information. In ASL, for example, raised brows mark yes/no questions and lowered brows mark wh-questions (Baker-Shenk 1983). To annotate these "
+          "text": "The hands are only part of a sign. The face, head, eyes, shoulders and torso carry grammatical information too. In ASL, questions, negation, topics, conditionals and relative clauses are all marked nonmanually, and mouth gestures can work like adverbs. These "
         },
         {
           "text": "nonmanual markers",
           "bold": true
         },
         {
-          "text": " precisely, we need a phonetic description of these articulators, just as Johnson & Liddell (2011) give one for the hand."
+          "text": " need a phonetic description, just as the hand does."
         }
       ]
     },
@@ -27,7 +27,498 @@
       "type": "heading-two",
       "children": [
         {
-          "text": "The face: FACS"
+          "text": "Grammatical and emotional faces"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Signers also use their faces to show emotion, as everyone does. The difficulty is that grammar and emotion share the same muscles: the furrowed brow of an ASL wh-question is also the brow of anger or puzzlement (Reilly & Bellugi 1996)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "What separates them is mainly timing and scope. Grammatical facial expressions switch on and off sharply and line up with a particular stretch of signing, such as a clause. Emotional expressions are not tied to the structure of the sentence in this way (Reilly, McIntire & Bellugi 1990; McCullough, Emmorey & Sereno 2005)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "So a phonetic description of the face should record what the face does: which muscles act, how strongly and when. What the movement means is a separate step of analysis. The Facial Action Coding System is built to do exactly this."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "The muscles of facial expression"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "To describe the face phonetically, it helps to know what moves it. The "
+        },
+        {
+          "text": "muscles of facial expression",
+          "bold": true
+        },
+        {
+          "text": " are a group of thin muscles that lie just under the skin. Unlike most skeletal muscles, which run from bone to bone across a joint, many of them attach to the skin or to other muscles at one end. When they contract they pull the skin, which makes wrinkles, bulges and furrows and changes the shape of the eyes, nose and mouth. All of them are supplied by the "
+        },
+        {
+          "text": "facial nerve",
+          "bold": true
+        },
+        {
+          "text": " (cranial nerve VII). A few other muscles also matter for the face in signing: the eyelid is raised by a muscle inside the eye socket, the jaw is moved by the muscles of chewing, and the tongue has its own muscles."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Figure 1 maps the main muscles and the action units they produce. They fall into a few functional groups."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/nonmanual/01-facial-muscles.png",
+      "caption": "Figure 1. The main muscles of facial expression, grouped by region, with the FACS action units each one produces. Schematic, not to scale.",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Forehead and brows",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Frontalis",
+              "bold": true
+            },
+            {
+              "text": " covers the forehead and is the only muscle that raises the brows. Its inner (medial) and outer (lateral) parts can act separately: the inner part raises the inner ends of the brows (AU1) and the outer part the outer ends (AU2). Together they raise the whole brow and wrinkle the forehead horizontally."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Three muscles pull the brows down, and FACS counts them together as AU4. "
+            },
+            {
+              "text": "Corrugator supercilii",
+              "bold": true
+            },
+            {
+              "text": " runs from the bridge of the nose out under the brow and pulls the brows together, making vertical lines between them. "
+            },
+            {
+              "text": "Depressor supercilii",
+              "bold": true
+            },
+            {
+              "text": " and "
+            },
+            {
+              "text": "procerus",
+              "bold": true
+            },
+            {
+              "text": ", on the bridge of the nose, pull the inner brow down."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The brows therefore have one raiser and three lowerers working against each other. Raised brows (AU1+2) and lowered brows (AU4) can combine: AU1+4 raises the inner corners while pulling the brows together, a common combination in sadness or worry."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Eyes",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Orbicularis oculi",
+              "bold": true
+            },
+            {
+              "text": " is a ring (sphincter) muscle around the eye. Its outer, "
+            },
+            {
+              "text": "orbital",
+              "bold": true
+            },
+            {
+              "text": " part lifts the cheeks and gathers the skin around the eye, producing crow's feet (AU6). Its inner, "
+            },
+            {
+              "text": "palpebral",
+              "bold": true
+            },
+            {
+              "text": " part lies in the eyelids and tightens or closes them (AU7 lid tightener; AU45 blink; AU46 wink)."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Levator palpebrae superioris",
+              "bold": true
+            },
+            {
+              "text": " lies inside the eye socket, not in the face, and is supplied by a different nerve (cranial nerve III). It raises the upper lid to widen the eyes (AU5). When it relaxes, the lid droops (AU41) or the eyes close (AU43)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Nose and upper lip",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Nasalis",
+              "bold": true
+            },
+            {
+              "text": " flares the nostrils (AU38) or narrows them (AU39)."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Levator labii superioris alaeque nasi",
+              "bold": true
+            },
+            {
+              "text": " runs down beside the nose and wrinkles it, pulling up the side of the nose and the upper lip (AU9, the nose wrinkle of disgust)."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Levator labii superioris",
+              "bold": true
+            },
+            {
+              "text": " raises the upper lip and can show the upper teeth (AU10)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Lip corners and cheeks",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "A fan of muscles pulls on the corners of the mouth from different directions. The direction of pull is what distinguishes them."
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Zygomaticus major",
+              "bold": true
+            },
+            {
+              "text": " pulls the corners up and back toward the cheekbone: the smile (AU12). "
+            },
+            {
+              "text": "Zygomaticus minor",
+              "bold": true
+            },
+            {
+              "text": " deepens the fold between the nose and the mouth (AU11)."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Levator anguli oris",
+              "bold": true
+            },
+            {
+              "text": " pulls the corners straight up into a sharper point (AU13)."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Buccinator",
+              "bold": true
+            },
+            {
+              "text": ", deep in the cheek, pulls the corners straight back and tightens them, making dimples (AU14). It also holds the cheek against the teeth, and it resists the air when the cheeks are puffed (AU33, AU34)."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Risorius",
+              "bold": true
+            },
+            {
+              "text": ", with the top of the "
+            },
+            {
+              "text": "platysma",
+              "bold": true
+            },
+            {
+              "text": ", stretches the lips sideways (AU20)."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Depressor anguli oris",
+              "bold": true
+            },
+            {
+              "text": " (also called triangularis) pulls the corners down (AU15)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Lips",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Orbicularis oris",
+              "bold": true
+            },
+            {
+              "text": " circles the mouth and gives the lips most of their shapes. Different parts of it press the lips together (AU24), tighten and narrow them (AU23), funnel them outward (AU22), and draw them in over the teeth (AU28)."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Incisivii labii",
+              "bold": true
+            },
+            {
+              "text": ", small slips attached near the front teeth, pull the lips forward into a pucker (AU18)."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Depressor labii inferioris",
+              "bold": true
+            },
+            {
+              "text": " pulls the lower lip down and out (AU16), which can part the lips (AU25)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Chin, jaw and neck",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Mentalis",
+              "bold": true
+            },
+            {
+              "text": " raises the skin of the chin and pushes the lower lip up, wrinkling the chin (AU17), as in a pout."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "The jaw is opened and closed by the "
+            },
+            {
+              "text": "muscles of chewing",
+              "bold": true
+            },
+            {
+              "text": " (supplied by cranial nerve V), not by facial muscles. FACS codes the jaw relaxing so that the mouth falls open (AU26), the mouth stretched wide by actively pulling the jaw down (AU27), and the jaw clenched by the "
+            },
+            {
+              "text": "masseter",
+              "bold": true
+            },
+            {
+              "text": " (AU31)."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Platysma",
+              "bold": true
+            },
+            {
+              "text": " is a broad sheet in the neck that pulls the lower lip and the corners of the mouth down and tenses the neck (AU21)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Why the muscles matter",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Action units are defined by "
+        },
+        {
+          "text": "appearance",
+          "bold": true
+        },
+        {
+          "text": ", not by which muscle fired. Some muscles produce more than one action unit (frontalis gives AU1 and AU2; orbicularis oculi gives AU6 and AU7), and some action units come from more than one muscle (AU4). Knowing the muscles explains why certain actions can or cannot be combined, which wrinkles and bulges to look for when coding, and why some actions are hard to make on purpose: many people cannot raise only the outer brow (AU2 without AU1) or move one side of the face alone. For sign language phonetics, the muscles are the facial equivalent of the joints of the hand: they are the articulators that a description of nonmanual markers is ultimately about."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "How FACS works"
         }
       ]
     },
@@ -42,22 +533,14 @@
           "bold": true
         },
         {
-          "text": " breaks any facial expression into numbered "
+          "text": " describes any facial movement as a combination of "
         },
         {
           "text": "action units (AUs)",
           "bold": true
         },
         {
-          "text": " (Ekman & Friesen 1978; Ekman, Friesen & Hager 2002). Each action unit is one visible movement produced by a particular muscle or group of muscles. A FACS code therefore describes what the face does, not what it means: instead of labelling a face \"surprised\" or \"questioning\", we list the action units we see."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The brow actions are the most important ones for many sign languages:"
+          "text": ". Each action unit is the smallest visible movement that a particular muscle or group of muscles produces (Ekman & Friesen 1978; Ekman, Friesen & Hager 2002). Baker-Shenk (1983) was the first to apply it in detail to a sign language, in her study of questions in ASL."
         }
       ]
     },
@@ -68,11 +551,11 @@
           "type": "list-item",
           "children": [
             {
-              "text": "AU1",
+              "text": "Action units",
               "bold": true
             },
             {
-              "text": " inner brow raiser: raises the inner ends of the brows."
+              "text": " are numbered. AU1 is the inner brow raiser, AU4 the brow lowerer, AU12 the lip corner puller, and so on. Units combine with a plus sign: AU1+2 raises the whole brow."
             }
           ]
         },
@@ -80,11 +563,11 @@
           "type": "list-item",
           "children": [
             {
-              "text": "AU2",
+              "text": "Intensity",
               "bold": true
             },
             {
-              "text": " outer brow raiser: raises the outer ends of the brows."
+              "text": " is written as a letter after the number, from A (trace) through B (slight), C (marked) and D (severe) to E (the maximum that person can produce). AU4C is a clearly lowered brow."
             }
           ]
         },
@@ -92,87 +575,58 @@
           "type": "list-item",
           "children": [
             {
-              "text": "AU4",
+              "text": "Side",
               "bold": true
             },
             {
-              "text": " brow lowerer: lowers the brows and pulls them together."
+              "text": ": an action on one side of the face only is marked R or L, as in R2 for the right outer brow."
             }
           ]
-        }
-      ]
-    },
-    {
-      "type": "image",
-      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/nonmanual/01-facs-brows.png",
-      "caption": "Figure 1. Brow action units: raised brows (AU1 + AU2) and lowered brows (AU4).",
-      "children": [
-        {
-          "text": ""
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "Other action units that often appear in signing include "
         },
         {
-          "text": "AU5",
-          "bold": true
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Timing",
+              "bold": true
+            },
+            {
+              "text": ": each action unit is coded as an event with an "
+            },
+            {
+              "text": "onset",
+              "bold": true
+            },
+            {
+              "text": " (it begins to appear), an "
+            },
+            {
+              "text": "apex",
+              "bold": true
+            },
+            {
+              "text": " (it is held at its peak) and an "
+            },
+            {
+              "text": "offset",
+              "bold": true
+            },
+            {
+              "text": " (it fades). These boundaries are what we compare with the timing of the signs."
+            }
+          ]
         },
         {
-          "text": " upper lid raiser (wide eyes), "
-        },
-        {
-          "text": "AU6",
-          "bold": true
-        },
-        {
-          "text": " cheek raiser, "
-        },
-        {
-          "text": "AU7",
-          "bold": true
-        },
-        {
-          "text": " lid tightener (squint), "
-        },
-        {
-          "text": "AU12",
-          "bold": true
-        },
-        {
-          "text": " lip corner puller, "
-        },
-        {
-          "text": "AU18",
-          "bold": true
-        },
-        {
-          "text": " lip pucker, "
-        },
-        {
-          "text": "AU25",
-          "bold": true
-        },
-        {
-          "text": " lips part, "
-        },
-        {
-          "text": "AU26",
-          "bold": true
-        },
-        {
-          "text": " jaw drop and "
-        },
-        {
-          "text": "AU43",
-          "bold": true
-        },
-        {
-          "text": " eyes closed. FACS also scores the intensity of each action unit from A (trace) to E (maximum), so AU4C is a clearly marked brow lowering."
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Beyond the face",
+              "bold": true
+            },
+            {
+              "text": ": FACS also has codes for head position (51–58), eye direction (61–64), looking at the other person (69) and a few gross behaviours such as a shoulder shrug (82). Codes 70–74 record that part of the face could not be seen."
+            }
+          ]
         }
       ]
     },
@@ -188,7 +642,7 @@
       "type": "heading-two",
       "children": [
         {
-          "text": "The head"
+          "text": "Action units for sign language research"
         }
       ]
     },
@@ -196,7 +650,223 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "FACS also has codes for head position. Each code names a direction of movement, so a head shake or a nod is a repeated alternation between two of them:"
+          "text": "Only a small set of action units comes up again and again in sign language research."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Brows and eyes",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/nonmanual/03-facs-upper-face.png",
+      "caption": "Figure 2. Upper-face action units most used in sign languages.",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "AU1",
+              "bold": true
+            },
+            {
+              "text": " inner brow raiser, "
+            },
+            {
+              "text": "AU2",
+              "bold": true
+            },
+            {
+              "text": " outer brow raiser, and together "
+            },
+            {
+              "text": "AU1+2",
+              "bold": true
+            },
+            {
+              "text": ", the raised brows of many questions and conditionals."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "AU4",
+              "bold": true
+            },
+            {
+              "text": " brow lowerer, which lowers the brows and pulls them together."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "AU5",
+              "bold": true
+            },
+            {
+              "text": " upper lid raiser (wide eyes), "
+            },
+            {
+              "text": "AU6",
+              "bold": true
+            },
+            {
+              "text": " cheek raiser, "
+            },
+            {
+              "text": "AU7",
+              "bold": true
+            },
+            {
+              "text": " lid tightener (a squint), "
+            },
+            {
+              "text": "AU43",
+              "bold": true
+            },
+            {
+              "text": " eyes closed and "
+            },
+            {
+              "text": "AU45",
+              "bold": true
+            },
+            {
+              "text": " blink."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Mouth",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/nonmanual/04-facs-lower-face.png",
+      "caption": "Figure 3. Lower-face action units, with the ASL mouth morphemes they approximate.",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "AU24",
+              "bold": true
+            },
+            {
+              "text": " lip pressor, "
+            },
+            {
+              "text": "AU18",
+              "bold": true
+            },
+            {
+              "text": " lip pucker and "
+            },
+            {
+              "text": "AU20",
+              "bold": true
+            },
+            {
+              "text": " lip stretcher change the shape of the lips."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "AU25",
+              "bold": true
+            },
+            {
+              "text": " lips part and "
+            },
+            {
+              "text": "AU26",
+              "bold": true
+            },
+            {
+              "text": " jaw drop open the mouth; "
+            },
+            {
+              "text": "AU19",
+              "bold": true
+            },
+            {
+              "text": " tongue show puts the tongue between the lips."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "AU33",
+              "bold": true
+            },
+            {
+              "text": " cheek blow and "
+            },
+            {
+              "text": "AU34",
+              "bold": true
+            },
+            {
+              "text": " cheek puff fill the cheeks with air."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Head and eye gaze",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/nonmanual/02-facs-head.png",
+      "caption": "Figure 4. FACS codes for head position and movement.",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -211,7 +881,7 @@
               "bold": true
             },
             {
-              "text": ": head turn left / right (rotation). Repeated, this is a head shake ("
+              "text": " head turn left / right; repeated, a head shake ("
             },
             {
               "text": "AU84",
@@ -230,7 +900,7 @@
               "bold": true
             },
             {
-              "text": ": head up / down. Repeated, this is a head nod ("
+              "text": " head up / down; repeated, a nod ("
             },
             {
               "text": "AU85",
@@ -249,7 +919,14 @@
               "bold": true
             },
             {
-              "text": ": head tilt left / right."
+              "text": " head tilt left / right, and "
+            },
+            {
+              "text": "AU57 / AU58",
+              "bold": true
+            },
+            {
+              "text": " head forward / back."
             }
           ]
         },
@@ -257,20 +934,178 @@
           "type": "list-item",
           "children": [
             {
-              "text": "AU57 / AU58",
+              "text": "AU61–64",
               "bold": true
             },
             {
-              "text": ": head forward / back."
+              "text": " eyes left, right, up and down, and "
+            },
+            {
+              "text": "69",
+              "bold": true
+            },
+            {
+              "text": " eyes on the other person, which matter for eye gaze in pointing, agreement and role shift."
             }
           ]
         }
       ]
     },
     {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "Coding grammatical markers"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "With these codes, a grammatical marker becomes a recipe of action units. These are the components commonly reported for ASL; signers vary, and not every component appears every time."
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Yes/no questions",
+              "bold": true
+            },
+            {
+              "text": ": raised brows (AU1+2), often with widened eyes (AU5) and the head forward (AU57) (Baker-Shenk 1983)."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Wh-questions",
+              "bold": true
+            },
+            {
+              "text": ": lowered brows (AU4), sometimes with a squint (AU7), a head shake (AU84) or a forward lean (Baker-Shenk 1983)."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Conditionals",
+              "bold": true
+            },
+            {
+              "text": " ('if' clauses): raised brows (AU1+2) with a tilt of the head (AU55 or AU56) (Reilly, McIntire & Bellugi 1990)."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Negation",
+              "bold": true
+            },
+            {
+              "text": ": a side-to-side head shake (AU84)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Mouth morphemes can be coded the same way (Liddell 1980):"
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "mm",
+              "bold": true
+            },
+            {
+              "text": ": lips pressed together and pushed forward (roughly AU24), meaning that an action is done easily or normally."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "th",
+              "bold": true
+            },
+            {
+              "text": ": the tongue slightly out between parted lips (AU19+25), meaning that an action is done carelessly."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "cs",
+              "bold": true
+            },
+            {
+              "text": ": lips stretched with the teeth together (roughly AU20+25), with the shoulder raised and the head turned or tilted toward it, meaning close by in space or time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Sign languages differ in how they use these actions. In Israeli Sign Language, Dachkovsky & Sandler (2009) analyse brow raise and squint as parts of a visual intonation system. Brow raise signals continuation or dependency, as in yes/no questions and 'if' clauses. Squint tells the addressee to retrieve information that is shared but not readily accessible, as in topics and relative clauses."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "A worked example",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Figure 5 shows how two ASL questions might be coded on separate tiers. Each marker starts at or just before the first sign of the question and ends with the last one, rather than following a single sign: this alignment with the sentence is the timing signature of a grammatical marker."
+        }
+      ]
+    },
+    {
       "type": "image",
-      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/nonmanual/02-facs-head.png",
-      "caption": "Figure 2. FACS codes for head position and movement.",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/nonmanual/05-facs-timing.png",
+      "caption": "Figure 5. Coding nonmanual markers as action units on tiers, with onset, apex, offset and intensity. Illustrative timings.",
       "children": [
         {
           "text": ""
@@ -297,7 +1132,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "For the shoulders, torso and other body parts there is no known formalized model comparable to FACS. Apart from a code for a shoulder shrug, FACS does not cover them. But it is not difficult to imagine how Johnson & Liddell's description of the fingers could be extended to any joint or muscular action by borrowing terminology from biology."
+          "text": "For the shoulders, torso and other body parts there is no known formalized model comparable to FACS; apart from a shoulder shrug, FACS does not cover them. But it is not difficult to imagine how Johnson & Liddell's description of the fingers could be extended to any given joint or muscular action by borrowing additional terminology from biology."
         }
       ]
     },
@@ -361,7 +1196,31 @@
           "bold": true
         },
         {
-          "text": "). Each of these could be given a small set of categorical values, like E, e, f and F for the finger joints."
+          "text": "). Each of these could be given a small set of categorical values, like E, e, f and F for the finger joints. The raised shoulder of 'cs' is an elevation."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "Measuring the face automatically"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Coding FACS by hand is slow: coders need extensive training, and every action unit's onset, apex and offset has to be found frame by frame. Computer vision can now estimate some of these measures directly from video, such as eyebrow height, eye aperture and head rotation. See Phonetics 5: Measurement techniques."
         }
       ]
     },
@@ -382,10 +1241,31 @@
       ]
     },
     {
-      "type": "paragraph",
+      "type": "numbered-list",
       "children": [
         {
-          "text": "In a clip with a question, list each nonmanual action you see as a FACS code (for example AU1 + AU2, AU54), with its approximate start and end. Then say which manual sign each one starts and ends with."
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Choose a short clip of a question. On separate tiers for the brows, eyes, mouth and head, code each action unit you see, with its intensity and its onset and offset."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "For each action unit, decide whether it is grammatical or emotional, using its timing relative to the signs."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Which of your action units match the components listed above, and which do not?"
+            }
+          ]
         }
       ]
     },
@@ -417,6 +1297,14 @@
       "type": "paragraph",
       "children": [
         {
+          "text": "Dachkovsky, Svetlana, and Wendy Sandler. 2009. Visual intonation in the prosody of a sign language. Language and Speech 52(2–3): 287–314."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
           "text": "Ekman, Paul, and Wallace V. Friesen. 1978. Facial Action Coding System: A Technique for the Measurement of Facial Movement. Palo Alto, CA: Consulting Psychologists Press."
         }
       ]
@@ -436,6 +1324,38 @@
           "text": "Johnson, Robert E., and Scott K. Liddell. 2011. Toward a phonetic representation of hand configuration: The fingers. Sign Language Studies 12(1): 5–45."
         }
       ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Liddell, Scott K. 1980. American Sign Language Syntax. The Hague: Mouton."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "McCullough, Stephen, Karen Emmorey, and Martin Sereno. 2005. Neural organization for recognition of grammatical and emotional facial expressions in deaf ASL signers and hearing nonsigners. Cognitive Brain Research 22(2): 193–203."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Reilly, Judy S., and Ursula Bellugi. 1996. Competition on the face: Affect and language in ASL motherese. Journal of Child Language 23(1): 219–239."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Reilly, Judy S., Marina McIntire, and Ursula Bellugi. 1990. The acquisition of conditionals in American Sign Language: Grammaticized facial expressions. Applied Psycholinguistics 11(4): 369–392."
+        }
+      ]
     }
   ],
   "title": "Phonetics 4: Nonmanual markers",
@@ -446,6 +1366,6 @@
   "slug": "phonetics-4-nonmanual-markers",
   "created_at": "2026-12-18T00:09:33.000Z",
   "created_by": "ehartz01",
-  "updated_at": "2026-12-18T00:09:33.000Z",
+  "updated_at": "2026-12-18T01:01:59.000Z",
   "updated_by": "ehartz01"
 }
