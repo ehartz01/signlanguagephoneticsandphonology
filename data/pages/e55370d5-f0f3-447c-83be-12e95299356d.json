@@ -1,0 +1,451 @@
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The face, head, shoulders and torso also carry linguistic information. In ASL, for example, raised brows mark yes/no questions and lowered brows mark wh-questions (Baker-Shenk 1983). To annotate these "
+        },
+        {
+          "text": "nonmanual markers",
+          "bold": true
+        },
+        {
+          "text": " precisely, we need a phonetic description of these articulators, just as Johnson & Liddell (2011) give one for the hand."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "The face: FACS"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The "
+        },
+        {
+          "text": "Facial Action Coding System (FACS)",
+          "bold": true
+        },
+        {
+          "text": " breaks any facial expression into numbered "
+        },
+        {
+          "text": "action units (AUs)",
+          "bold": true
+        },
+        {
+          "text": " (Ekman & Friesen 1978; Ekman, Friesen & Hager 2002). Each action unit is one visible movement produced by a particular muscle or group of muscles. A FACS code therefore describes what the face does, not what it means: instead of labelling a face \"surprised\" or \"questioning\", we list the action units we see."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The brow actions are the most important ones for many sign languages:"
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "AU1",
+              "bold": true
+            },
+            {
+              "text": " inner brow raiser: raises the inner ends of the brows."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "AU2",
+              "bold": true
+            },
+            {
+              "text": " outer brow raiser: raises the outer ends of the brows."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "AU4",
+              "bold": true
+            },
+            {
+              "text": " brow lowerer: lowers the brows and pulls them together."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/nonmanual/01-facs-brows.png",
+      "caption": "Figure 1. Brow action units: raised brows (AU1 + AU2) and lowered brows (AU4).",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Other action units that often appear in signing include "
+        },
+        {
+          "text": "AU5",
+          "bold": true
+        },
+        {
+          "text": " upper lid raiser (wide eyes), "
+        },
+        {
+          "text": "AU6",
+          "bold": true
+        },
+        {
+          "text": " cheek raiser, "
+        },
+        {
+          "text": "AU7",
+          "bold": true
+        },
+        {
+          "text": " lid tightener (squint), "
+        },
+        {
+          "text": "AU12",
+          "bold": true
+        },
+        {
+          "text": " lip corner puller, "
+        },
+        {
+          "text": "AU18",
+          "bold": true
+        },
+        {
+          "text": " lip pucker, "
+        },
+        {
+          "text": "AU25",
+          "bold": true
+        },
+        {
+          "text": " lips part, "
+        },
+        {
+          "text": "AU26",
+          "bold": true
+        },
+        {
+          "text": " jaw drop and "
+        },
+        {
+          "text": "AU43",
+          "bold": true
+        },
+        {
+          "text": " eyes closed. FACS also scores the intensity of each action unit from A (trace) to E (maximum), so AU4C is a clearly marked brow lowering."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "The head"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "FACS also has codes for head position. Each code names a direction of movement, so a head shake or a nod is a repeated alternation between two of them:"
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "AU51 / AU52",
+              "bold": true
+            },
+            {
+              "text": ": head turn left / right (rotation). Repeated, this is a head shake ("
+            },
+            {
+              "text": "AU84",
+              "bold": true
+            },
+            {
+              "text": ")."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "AU53 / AU54",
+              "bold": true
+            },
+            {
+              "text": ": head up / down. Repeated, this is a head nod ("
+            },
+            {
+              "text": "AU85",
+              "bold": true
+            },
+            {
+              "text": ")."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "AU55 / AU56",
+              "bold": true
+            },
+            {
+              "text": ": head tilt left / right."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "AU57 / AU58",
+              "bold": true
+            },
+            {
+              "text": ": head forward / back."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/nonmanual/02-facs-head.png",
+      "caption": "Figure 2. FACS codes for head position and movement.",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "Shoulders, torso and other articulators"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "For the shoulders, torso and other body parts there is no known formalized model comparable to FACS. Apart from a code for a shoulder shrug, FACS does not cover them. But it is not difficult to imagine how Johnson & Liddell's description of the fingers could be extended to any joint or muscular action by borrowing terminology from biology."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "For example, the torso can lean forward or back ("
+        },
+        {
+          "text": "flexion",
+          "bold": true
+        },
+        {
+          "text": " and "
+        },
+        {
+          "text": "extension",
+          "bold": true
+        },
+        {
+          "text": "), lean sideways ("
+        },
+        {
+          "text": "lateral flexion",
+          "bold": true
+        },
+        {
+          "text": ") or twist ("
+        },
+        {
+          "text": "rotation",
+          "bold": true
+        },
+        {
+          "text": "), and the shoulders can be raised or lowered ("
+        },
+        {
+          "text": "elevation",
+          "bold": true
+        },
+        {
+          "text": " and "
+        },
+        {
+          "text": "depression",
+          "bold": true
+        },
+        {
+          "text": ") or moved forward or back ("
+        },
+        {
+          "text": "protraction",
+          "bold": true
+        },
+        {
+          "text": " and "
+        },
+        {
+          "text": "retraction",
+          "bold": true
+        },
+        {
+          "text": "). Each of these could be given a small set of categorical values, like E, e, f and F for the finger joints."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "Exercise"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "In a clip with a question, list each nonmanual action you see as a FACS code (for example AU1 + AU2, AU54), with its approximate start and end. Then say which manual sign each one starts and ends with."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "References"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Baker-Shenk, Charlotte. 1983. A microanalysis of the nonmanual components of questions in American Sign Language. PhD dissertation, University of California, Berkeley."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Ekman, Paul, and Wallace V. Friesen. 1978. Facial Action Coding System: A Technique for the Measurement of Facial Movement. Palo Alto, CA: Consulting Psychologists Press."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Ekman, Paul, Wallace V. Friesen, and Joseph C. Hager. 2002. Facial Action Coding System: The Manual. Salt Lake City: A Human Face."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Johnson, Robert E., and Scott K. Liddell. 2011. Toward a phonetic representation of hand configuration: The fingers. Sign Language Studies 12(1): 5–45."
+        }
+      ]
+    }
+  ],
+  "title": "Phonetics 4: Nonmanual markers",
+  "autogenerate": {
+    "enabled": false,
+    "type": "custom"
+  },
+  "slug": "phonetics-4-nonmanual-markers",
+  "created_at": "2026-12-18T00:09:33.000Z",
+  "created_by": "ehartz01",
+  "updated_at": "2026-12-18T00:09:33.000Z",
+  "updated_by": "ehartz01"
+}

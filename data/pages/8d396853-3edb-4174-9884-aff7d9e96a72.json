@@ -1,0 +1,357 @@
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Movement can be described in two ways. From a "
+        },
+        {
+          "text": "visual",
+          "bold": true
+        },
+        {
+          "text": " point of view, we describe the path the hand traces through space, as an addressee sees it. From an "
+        },
+        {
+          "text": "articulatory",
+          "bold": true
+        },
+        {
+          "text": " point of view, we describe the joint actions that produce that path. The two descriptions answer different questions, and both are needed."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "From a visual point of view"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "A visual description treats the hand as a point moving through space and records the direction and shape of its path. "
+        },
+        {
+          "text": "Path movements",
+          "bold": true
+        },
+        {
+          "text": " change where the hand is, as in ALL-WAY. "
+        },
+        {
+          "text": "Local (internal) movements",
+          "bold": true
+        },
+        {
+          "text": " change the handshape or the wrist without moving the hand through space, as in the repeated wrist flexions of RAIN."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "To say which way a path goes, we need a frame of reference. There are two common choices: a coordinate system and the anatomical planes."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-three",
+      "children": [
+        {
+          "text": "Coordinate systems"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "A "
+        },
+        {
+          "text": "coordinate system",
+          "bold": true
+        },
+        {
+          "text": " names directions along three axes fixed to the signer: up and down, the signer's left and right, and toward and away from the body. A movement is described as a direction in this frame, plus a path shape such as straight, arc, circle or zigzag. HamNoSys describes movement this way (Hanke 2004)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/movement/01-coordinate-system.png",
+      "caption": "Figure 1. A coordinate system fixed to the signer. Each movement is described as a direction along these axes.",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-three",
+      "children": [
+        {
+          "text": "Anatomical planes"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The "
+        },
+        {
+          "text": "anatomical planes",
+          "bold": true
+        },
+        {
+          "text": " come from anatomy and kinesiology. Instead of naming a direction, they name the flat surface that a movement lies in. Three planes pass through the body at right angles to each other:"
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Sagittal plane",
+              "bold": true
+            },
+            {
+              "text": ": divides the body into left and right. Movements in it go forward and back, and up and down."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Frontal (coronal) plane",
+              "bold": true
+            },
+            {
+              "text": ": divides the body into front and back. Movements in it go side to side, and up and down."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Transverse (horizontal) plane",
+              "bold": true
+            },
+            {
+              "text": ": divides the body into top and bottom. Movements in it go forward and back, and side to side, like moving the hand across a table top."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/movement/02-anatomical-planes.png",
+      "caption": "Figure 2. The three anatomical planes, each with a circular movement lying in it, and the joint actions that happen in that plane.",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-three",
+      "children": [
+        {
+          "text": "Comparing the two"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The two frames suit different movements. A coordinate system is simplest for straight paths, because a straight path is a single direction. The planes are simplest for curved paths: a circle has no single direction, but it does lie in one plane, so a circular movement can be described as a circle in the frontal, sagittal or transverse plane."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The planes also link the visual description to the articulators, because each kind of joint action happens in a particular plane. Flexion and extension happen in the sagittal plane, abduction and adduction in the frontal plane, and rotation in the transverse plane (when the body is in the standard upright posture)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "From an articulatory point of view"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "An articulatory description lists the joint actions that produce a movement, using the terms from Phonetics 1 and 2: which joints move, in which direction (flexion, extension, abduction, rotation and so on), and how far."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "The visual and articulatory descriptions do not line up one to one: the same visible path can be produced by different joints. In Figure 3 the hand moves forward and up in both panels, once by flexing the shoulder and once by flexing the elbow. Producing a movement with a joint closer to the torso than in the citation form is called "
+        },
+        {
+          "text": "proximalization",
+          "bold": true
+        },
+        {
+          "text": ", and using a joint farther from the torso is called "
+        },
+        {
+          "text": "distalization",
+          "bold": true
+        },
+        {
+          "text": ". Adult learners of ASL tend to proximalize (Mirus, Rathmann & Meier 2001)."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/movement/03-same-path-different-joints.png",
+      "caption": "Figure 3. The same hand path produced at the shoulder (proximal) and at the elbow (distal).",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "A visual description captures what the addressee sees, which is what makes two signs look alike or different. An articulatory description captures what the signer does, which is what we need to explain variation such as proximalization by learners and distalization in casual signing."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "Exercise"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Describe the stroke of ALL-WAY twice: once as a path in space, using either a coordinate system or the anatomical planes, and once as a list of joint actions from Phonetics 1 and 2."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "References"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Hanke, Thomas. 2004. HamNoSys: Representing sign language data in language resources and language processing contexts. In Proceedings of the LREC 2004 Workshop on the Representation and Processing of Sign Languages, 1–6."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Mirus, Gene, Christian Rathmann, and Richard P. Meier. 2001. Proximalization and distalization of sign movement in adult learners. In Valerie Dively et al. (eds.), Signed Languages: Discoveries from International Research, 103–119. Washington, DC: Gallaudet University Press."
+        }
+      ]
+    }
+  ],
+  "title": "Phonetics 3: Describing movement",
+  "autogenerate": {
+    "enabled": false,
+    "type": "custom"
+  },
+  "slug": "phonetics-3-describing-movement",
+  "created_at": "2026-12-18T00:09:33.000Z",
+  "created_by": "ehartz01",
+  "updated_at": "2026-12-18T00:09:33.000Z",
+  "updated_by": "ehartz01"
+}

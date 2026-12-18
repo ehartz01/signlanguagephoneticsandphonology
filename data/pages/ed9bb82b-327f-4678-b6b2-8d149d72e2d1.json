@@ -1,0 +1,319 @@
+{
+  "content": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Sign language phonetics measures articulation in three main ways. Each trades precision against cost, effort and the kind of data it can be used on."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/measurement/01-measurement-techniques.png",
+      "caption": "Figure 1. Three ways to measure signing: manual annotation, motion capture and pose estimation.",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "Manual annotation software"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "In "
+        },
+        {
+          "text": "manual annotation",
+          "bold": true
+        },
+        {
+          "text": ", a researcher watches video and types time-aligned labels, such as glosses, phases of a sign or joint actions, onto separate layers called "
+        },
+        {
+          "text": "tiers",
+          "bold": true
+        },
+        {
+          "text": "."
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "ELAN",
+              "bold": true
+            },
+            {
+              "text": ", developed at the Max Planck Institute for Psycholinguistics in Nijmegen, is widely used for sign language corpora (Wittenburg et al. 2006; Crasborn & Sloetjes 2008)."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "SignStream",
+              "bold": true
+            },
+            {
+              "text": ", developed by Carol Neidle and colleagues at Boston University for the American Sign Language Linguistic Research Project, was designed for ASL and has detailed conventions for annotating nonmanual markers (Neidle, Sclaroff & Athitsos 2001)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Manual annotation works on any video, including existing corpora, and it records linguistic categories directly. But it is slow, depends on the annotator's judgement, and can only be as precise as the video's frame rate: at 30 frames per second, each frame lasts about 33 milliseconds. The annotations on this site are an example."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "Motion capture"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Motion capture",
+          "bold": true
+        },
+        {
+          "text": " records the 3D position of markers or sensors on the body many times a second. From these positions we can compute distances, speeds and accelerations precisely."
+        }
+      ]
+    },
+    {
+      "type": "bulleted-list",
+      "children": [
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Tyrone & Mauk (2010) used optoelectronic motion capture to measure how far the forehead sign WONDER is lowered at different signing rates and in different phonetic contexts."
+            }
+          ]
+        },
+        {
+          "type": "list-item",
+          "children": [
+            {
+              "text": "Ronnie Wilbur's group has used motion capture to test the Event Visibility Hypothesis: telic verbs (events with an end point) and atelic verbs differ in their movement, with telic verbs showing a sharper deceleration at the end (Malaia & Wilbur 2012). Later studies extended this to Austrian Sign Language."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Motion capture is the most precise of the three techniques. It needs a laboratory and specialist equipment, markers can get in the way of natural signing, the fingers are hard to track, and it cannot be used on video that has already been recorded."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "Pose estimation and computer vision"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Pose estimation",
+          "bold": true
+        },
+        {
+          "text": " uses computer vision to estimate the positions of body, hand and face "
+        },
+        {
+          "text": "keypoints",
+          "bold": true
+        },
+        {
+          "text": " from ordinary video, with no markers. Widely used tools include OpenPose (Cao et al. 2021) and MediaPipe. More recent models reconstruct a full 3D hand mesh from a single image (for example HaMeR; Pavlakos et al. 2024)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Börstell (2023) used MediaPipe on Swedish Sign Language videos to estimate the articulation phase of signs, hand dominance, the number of hands and the place of articulation."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Pose estimation can be run on existing video and on large corpora, cheaply and quickly. Its estimates are less precise than motion capture, it struggles when hands overlap, blur or leave the frame, and most tools give 2D positions unless a 3D model is used, so its output should be checked against manual annotation."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "Exercise"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "For each technique, name one research question it is well suited to and one it is not."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "heading-two",
+      "children": [
+        {
+          "text": "References"
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Börstell, Carl. 2023. Extracting sign language articulation from videos with MediaPipe. In Proceedings of the 24th Nordic Conference on Computational Linguistics (NoDaLiDa), 169–178."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Cao, Zhe, Gines Hidalgo, Tomas Simon, Shih-En Wei, and Yaser Sheikh. 2021. OpenPose: Realtime multi-person 2D pose estimation using part affinity fields. IEEE Transactions on Pattern Analysis and Machine Intelligence 43(1): 172–186."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Crasborn, Onno, and Han Sloetjes. 2008. Enhanced ELAN functionality for sign language corpora. In Proceedings of the 3rd Workshop on the Representation and Processing of Sign Languages (LREC 2008), 39–43."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Malaia, Evie, and Ronnie B. Wilbur. 2012. Kinematic signatures of telic and atelic events in ASL predicates. Language and Speech 55(3): 407–421."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Neidle, Carol, Stan Sclaroff, and Vassilis Athitsos. 2001. SignStream: A tool for linguistic and computer vision research on visual-gestural language data. Behavior Research Methods, Instruments, and Computers 33(3): 311–320."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Pavlakos, Georgios, Dandan Shan, Ilija Radosavovic, Angjoo Kanazawa, David Fouhey, and Jitendra Malik. 2024. Reconstructing hands in 3D with transformers. In Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR 2024)."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Tyrone, Martha E., and Claude E. Mauk. 2010. Sign lowering and phonetic reduction in American Sign Language. Journal of Phonetics 38(2): 317–328."
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Wittenburg, Peter, Hennie Brugman, Albert Russel, Alex Klassmann, and Han Sloetjes. 2006. ELAN: A professional framework for multimodality research. In Proceedings of the Fifth International Conference on Language Resources and Evaluation (LREC 2006)."
+        }
+      ]
+    }
+  ],
+  "title": "Phonetics 5: Measurement techniques",
+  "autogenerate": {
+    "enabled": false,
+    "type": "custom"
+  },
+  "slug": "phonetics-5-measurement-techniques",
+  "created_at": "2026-12-18T00:09:33.000Z",
+  "created_by": "ehartz01",
+  "updated_at": "2026-12-18T00:09:33.000Z",
+  "updated_by": "ehartz01"
+}
