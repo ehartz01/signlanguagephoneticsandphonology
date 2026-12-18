@@ -114,6 +114,38 @@
       "type": "paragraph",
       "children": [
         {
+          "text": "Descriptions of signs usually replace left and right with terms defined by the signing hand. "
+        },
+        {
+          "text": "Ipsilateral",
+          "bold": true
+        },
+        {
+          "text": " means on the same side of the body as the dominant (signing) hand, and "
+        },
+        {
+          "text": "contralateral",
+          "bold": true
+        },
+        {
+          "text": " means on the opposite side, across the body. This way, one description fits both right- and left-handed signers: a sign that moves across the body moves contralaterally for both, even though it moves to the left for one and to the right for the other."
+        }
+      ]
+    },
+    {
+      "type": "image",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/movement/04-ipsilateral-contralateral.png",
+      "caption": "Figure 2. Ipsilateral and contralateral for a right-handed and a left-handed signer.",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
           "text": ""
         }
       ]
@@ -186,7 +218,7 @@
     {
       "type": "image",
       "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/movement/02-anatomical-planes-v2.png",
-      "caption": "Figure 2. The three anatomical planes, each with a circular movement lying in it.",
+      "caption": "Figure 3. The three anatomical planes, each with a circular movement lying in it.",
       "children": [
         {
           "text": ""
@@ -246,7 +278,7 @@
       "type": "paragraph",
       "children": [
         {
-          "text": "The visual and articulatory descriptions do not line up one to one: the same visible path can be produced by different joints. In Figure 3 the hand moves forward and up in both panels, once by flexing the shoulder and once by flexing the elbow. Producing a movement with a joint closer to the torso than in the citation form is called "
+          "text": "The visual and articulatory descriptions do not line up one to one: the same visible path can be produced by different joints. In Figure 4 the hand moves forward and up in both panels, once by flexing the shoulder and once by flexing the elbow. Producing a movement with a joint closer to the torso than in the citation form is called "
         },
         {
           "text": "proximalization",
@@ -267,7 +299,7 @@
     {
       "type": "image",
       "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/movement/03-same-path-different-joints.png",
-      "caption": "Figure 3. The same hand path produced at the shoulder (proximal) and at the elbow (distal).",
+      "caption": "Figure 4. The same hand path produced at the shoulder (proximal) and at the elbow (distal).",
       "children": [
         {
           "text": ""
