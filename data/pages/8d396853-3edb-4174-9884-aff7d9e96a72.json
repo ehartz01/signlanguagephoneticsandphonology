@@ -185,8 +185,8 @@
     },
     {
       "type": "image",
-      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/movement/02-anatomical-planes.png",
-      "caption": "Figure 2. The three anatomical planes, each with a circular movement lying in it, and the joint actions that happen in that plane.",
+      "url": "https://raw.githubusercontent.com/ehartz01/signlanguagephoneticsandphonology/main/images/movement/02-anatomical-planes-v2.png",
+      "caption": "Figure 2. The three anatomical planes, each with a circular movement lying in it.",
       "children": [
         {
           "text": ""
@@ -215,14 +215,6 @@
       "children": [
         {
           "text": "The two frames suit different movements. A coordinate system is simplest for straight paths, because a straight path is a single direction. The planes are simplest for curved paths: a circle has no single direction, but it does lie in one plane, so a circular movement can be described as a circle in the frontal, sagittal or transverse plane."
-        }
-      ]
-    },
-    {
-      "type": "paragraph",
-      "children": [
-        {
-          "text": "The planes also link the visual description to the articulators, because each kind of joint action happens in a particular plane. Flexion and extension happen in the sagittal plane, abduction and adduction in the frontal plane, and rotation in the transverse plane (when the body is in the standard upright posture)."
         }
       ]
     },
