@@ -1,5 +1,89 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 3,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer brings articulators into initial configuration by abducting shoulder and flexing elbow."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "onset",
+          "category": "temporal breakdown"
+        },
+        {
+          "tag": "shoulder abduction",
+          "category": "movement type"
+        },
+        {
+          "tag": "elbow flexion",
+          "category": "movement type"
+        },
+        {
+          "tag": "abduction",
+          "category": "movement type"
+        },
+        {
+          "tag": "flexion",
+          "category": "movement type"
+        }
+      ],
+      "uuid": "04ee7ba1-6abf-48bf-8c5d-6546b09c7a4d"
+    },
+    {
+      "start_time": 2,
+      "end_time": 9,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer adducts shoulder twice."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "shoulder adduction",
+          "category": "movement type"
+        },
+        {
+          "tag": "stroke",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "34b2ba50-b3c7-4253-9c75-a1fa86f3723c"
+    },
+    {
+      "start_time": 8,
+      "end_time": 12,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Shoulder returns articulators to rest."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "offset - temporal breakdown",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "79cac8b1-2de6-41d9-a6d2-40b1582e4600"
+    }
+  ],
   "set": "Default",
   "event_id": "5bd8a535-9b92-4727-acfe-99f7716d5d93",
   "source_id": "d8af1546-2060-4ff7-8978-53a5e6cf4404"
