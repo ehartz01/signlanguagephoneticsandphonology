@@ -1,5 +1,77 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 5,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer moves hands from rest into initial configuration."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "onset",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "9aecfe5a-13c1-4053-b3ba-0ea50a96ae80"
+    },
+    {
+      "start_time": 4,
+      "end_time": 9,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer alternates between radial and ulnar deviation performing seven movements: ulnar-radial-ulnar-radial-ulnar-radial."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "stroke",
+          "category": "temporal breakdown"
+        },
+        {
+          "tag": "radial deviation",
+          "category": "movement type"
+        },
+        {
+          "tag": "ulnar deviation",
+          "category": "movement type"
+        }
+      ],
+      "uuid": "b7e72f0e-0c73-423e-bd51-7eafc78e2032"
+    },
+    {
+      "start_time": 8,
+      "end_time": 12,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The signer returns her hands to rest."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "offset - temporal breakdown",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "dfda297d-e14e-478b-8bca-d2a5f3e34e68"
+    }
+  ],
   "set": "Default",
   "event_id": "3001efd2-6cb5-4a3b-b2ed-01a5cf6f12d5",
   "source_id": "04d59cf6-a6f1-49e3-b4e8-6cfe3faf3119"
