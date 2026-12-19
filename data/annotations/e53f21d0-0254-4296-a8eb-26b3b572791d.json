@@ -1,5 +1,35 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 4,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer repeats elbow extension while displacing supinated B handshape to ipsilateral side of low neutral space via external rotation."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "handshape",
+          "category": "parameter"
+        },
+        {
+          "tag": "location",
+          "category": "parameter"
+        },
+        {
+          "tag": "movement",
+          "category": "parameter"
+        }
+      ],
+      "uuid": "588bb04b-70a4-47d4-819b-c985d740b0a7"
+    }
+  ],
   "set": "Default",
   "event_id": "b88d21b3-cabe-4f88-bdac-4ea09252ebb5",
   "source_id": "6074eacf-ac43-4175-9c46-2d59d09beae8"
