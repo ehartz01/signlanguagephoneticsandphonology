@@ -1,5 +1,60 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 2,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer brings C hand to contact back of non-dominant hand."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "onset",
+          "category": "temporal breakdown"
+        },
+        {
+          "tag": "handshape",
+          "category": "parameter"
+        },
+        {
+          "tag": "location",
+          "category": "parameter"
+        }
+      ],
+      "uuid": "6f94b1d1-42d3-4297-a679-6cd6951e1be5"
+    },
+    {
+      "start_time": 1,
+      "end_time": 3,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer taps dominant hand against location twice using internal rotation."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "movement",
+          "category": "parameter"
+        },
+        {
+          "tag": "internal rotation",
+          "category": "movement type"
+        }
+      ],
+      "uuid": "7305ff19-7468-461b-93bf-60e4f86c1797"
+    }
+  ],
   "set": "Default",
   "event_id": "dd9d3b91-4d84-470e-9523-c1ec9ee74f41",
   "source_id": "85c85609-f9ec-47b6-b1f2-5cce423f027b"
