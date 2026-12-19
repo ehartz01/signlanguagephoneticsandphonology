@@ -184,6 +184,118 @@
       ]
     },
     {
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "event1": {
+        "uuid": "32ab19b7-36af-46ac-b021-32c3e7fc38b0"
+      },
+      "event2": {
+        "uuid": "0f03ae3f-e168-406c-94c4-c39946fbc1d5"
+      },
+      "type": "event-comparison",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "event1": {
+        "uuid": "dd9d3b91-4d84-470e-9523-c1ec9ee74f41"
+      },
+      "event2": {
+        "uuid": "9b489a37-3ac3-42ca-b3c2-17c20584298b"
+      },
+      "type": "event-comparison",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "event1": {
+        "uuid": "ae9959cf-cc06-4a55-8da9-5f30d38fb267"
+      },
+      "event2": {
+        "uuid": "f21471de-5d09-40e4-b720-f913ffad033e"
+      },
+      "type": "event-comparison",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "event1": {
+        "uuid": "b88d21b3-cabe-4f88-bdac-4ea09252ebb5"
+      },
+      "event2": {
+        "uuid": "0323b060-ec2e-4c2f-989a-ba4a74b31a92"
+      },
+      "type": "event-comparison",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "children": [
         {
@@ -208,7 +320,7 @@
   "slug": "a-simplified-phonological-mode-the-5-paramet",
   "created_at": "2026-12-17T19:32:02.061Z",
   "created_by": "ehartz01",
-  "updated_at": "2026-12-17T20:03:32.997Z",
+  "updated_at": "2026-12-19T00:26:20.456Z",
   "updated_by": "ehartz01",
   "parent": "22a6e505-4e6c-4cab-8d8e-588d9deca87a"
 }
