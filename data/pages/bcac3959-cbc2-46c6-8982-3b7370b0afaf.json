@@ -108,6 +108,34 @@
       ]
     },
     {
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "event1": {
+        "uuid": "3057fe26-0900-4d73-97b0-32481c14031e"
+      },
+      "event2": {
+        "uuid": "dead7f66-bcca-478d-a79e-da98d9c10eb5"
+      },
+      "type": "event-comparison",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "children": [
         {
@@ -131,6 +159,34 @@
         },
         {
           "text": " brings the upper arm toward the body. An example of an ASL sign that uses abduction is TABLE. An example of an ASL sign that uses adduction is CRACKER."
+        }
+      ]
+    },
+    {
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "event1": {
+        "uuid": "3d7db149-2ad4-4bb6-a030-4410984533a9"
+      },
+      "event2": {
+        "uuid": "fb635490-fc67-4de0-8321-f638048961ce"
+      },
+      "type": "event-comparison",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -161,6 +217,29 @@
         },
         {
           "text": " goes away from the body. This rotation affects the whole arm and is not to be confused with pronation and supination which happens at a more distal articulator. An example of internal rotation can be found in the ASL sign CRACKER, and an example external rotation in the ASL sign OPEN."
+        }
+      ]
+    },
+    {
+      "uuid": "a902b063-a13b-4b4b-93f7-12851f073308",
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -220,10 +299,61 @@
       ]
     },
     {
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "event1": {
+        "uuid": "7ebc8fb6-e609-4cfb-bcf9-9b6e944148b4"
+      },
+      "event2": {
+        "uuid": "b5d39c57-8d07-4f5a-aeb4-896aebef08eb"
+      },
+      "type": "event-comparison",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "children": [
         {
           "text": "Pronation involves rotation such that the palms face down. Supination is the opposite, it brings the palms face up. In the ASL DIE, the dominant hand supinates while the non-dominant hand pronates."
+        }
+      ]
+    },
+    {
+      "uuid": "65b2e65f-ccb6-49ec-9396-0c44889644e9",
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -266,6 +396,34 @@
       ]
     },
     {
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "event1": {
+        "uuid": "93268f6c-f3a8-4a9d-a1a7-2281f4004e51"
+      },
+      "event2": {
+        "uuid": "148169ae-2efc-4ca5-b28e-6eac13258ea3"
+      },
+      "type": "event-comparison",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
       "type": "paragraph",
       "children": [
         {
@@ -277,6 +435,29 @@
         },
         {
           "text": " (moving in the direction of the pinky) and radial deviation (moving in the direction of the thumb). The ASL interjection i(hi) involves alternating radial and ulnar deviation."
+        }
+      ]
+    },
+    {
+      "uuid": "3001efd2-6cb5-4a3b-b2ed-01a5cf6f12d5",
+      "includes": [
+        "media",
+        "annotations",
+        "label",
+        "description"
+      ],
+      "type": "event",
+      "children": [
+        {
+          "text": ""
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": ""
         }
       ]
     },
@@ -297,6 +478,6 @@
   "slug": "phonetics-1-articulatory-movements-from-the",
   "created_at": "2026-12-17T20:24:08.799Z",
   "created_by": "ehartz01",
-  "updated_at": "2026-12-17T20:24:08.799Z",
+  "updated_at": "2026-12-19T00:24:13.289Z",
   "updated_by": "ehartz01"
 }
