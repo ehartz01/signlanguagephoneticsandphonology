@@ -1,5 +1,77 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 3,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer moves articulators into initial pose."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "onset",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "fd41b7c2-d6d6-4924-919b-9389abdd4f9e"
+    },
+    {
+      "start_time": 2,
+      "end_time": 8,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer flexes shoulder/humerus. "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "stroke",
+          "category": "temporal breakdown"
+        },
+        {
+          "tag": "flexion",
+          "category": "movement type"
+        },
+        {
+          "tag": "shoulder flexion",
+          "category": "movement type"
+        }
+      ],
+      "uuid": "57318ff9-154b-43bf-9b8e-85558f0dee9d"
+    },
+    {
+      "start_time": 7,
+      "end_time": 12,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer returns articulators to rest."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "offset - temporal breakdown",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "a76b4ff4-7ba3-42e4-906d-3083975f2db9"
+    }
+  ],
   "set": "Default",
   "event_id": "dead7f66-bcca-478d-a79e-da98d9c10eb5",
   "source_id": "4858f178-9986-4af4-8ae4-84c7149a500c"
