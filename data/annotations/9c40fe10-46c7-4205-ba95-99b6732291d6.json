@@ -1,5 +1,73 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 3,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer moves articulators to initial configuration."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "onset",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "6c295e1d-2180-49e7-9b43-4c5fb59b81be"
+    },
+    {
+      "start_time": 2,
+      "end_time": 7,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "signer adducts shoulder twice"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "stroke",
+          "category": "temporal breakdown"
+        },
+        {
+          "tag": "adduction",
+          "category": "movement type"
+        }
+      ],
+      "uuid": "665d00a1-0cd1-4252-a8f6-97f79e83b497"
+    },
+    {
+      "start_time": 6,
+      "end_time": 12,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "SIgner moves articulators to rest."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "offset - temporal breakdown",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "6e1027da-7b7d-4c08-9a99-e5219983e316"
+    }
+  ],
   "set": "Default",
   "event_id": "3d7db149-2ad4-4bb6-a030-4410984533a9",
   "source_id": "9fd75ad3-8b22-4b8d-83d7-8b1fda1f37dd"
