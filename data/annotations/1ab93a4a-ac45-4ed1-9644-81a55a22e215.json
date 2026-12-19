@@ -1,5 +1,77 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 3,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer begins to move articulators to initial position."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "onset",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "67a4469a-8083-4b2f-b4c9-999d76abf198"
+    },
+    {
+      "start_time": 2,
+      "end_time": 6,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer deviates wrist to ulnar side twice."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "stroke",
+          "category": "temporal breakdown"
+        },
+        {
+          "tag": "wrist",
+          "category": "ulnar deviation"
+        },
+        {
+          "tag": "ulnar deviation",
+          "category": "movement type"
+        }
+      ],
+      "uuid": "909a0020-12b2-4185-8e31-0aba61d65aaa"
+    },
+    {
+      "start_time": 6,
+      "end_time": 12,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer moves articulators back to rest."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "offset - temporal breakdown",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "4b11c513-d7b2-4a4f-8c31-f08aa16d665a"
+    }
+  ],
   "set": "Default",
   "event_id": "148169ae-2efc-4ca5-b28e-6eac13258ea3",
   "source_id": "252123ee-99e8-4f22-8e5d-606792ea5e0f"
