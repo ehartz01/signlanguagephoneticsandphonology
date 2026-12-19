@@ -1,5 +1,73 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 4,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer moves articulators from rest to initial configuration via shoulder flexion and elbow flexion. "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "onset",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "a054a4d0-388c-4a4d-b3af-f1281425660e"
+    },
+    {
+      "start_time": 3,
+      "end_time": 9,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer extends shoulder while flexing MCP joints of index, middle, ring, and pinky figners."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "stroke",
+          "category": "temporal breakdown"
+        },
+        {
+          "tag": "shoulder extension",
+          "category": "movement type"
+        }
+      ],
+      "uuid": "ebb66a0e-f9bf-4ab7-8cd1-d8fe985d5649"
+    },
+    {
+      "start_time": 8,
+      "end_time": 12,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer moves articulators to rest by flexing shoulders and extending elbows."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "offset - movement type",
+          "category": "movement type"
+        }
+      ],
+      "uuid": "f566b4cc-b87b-4972-9e98-575d0d7d1414"
+    }
+  ],
   "set": "Default",
   "event_id": "3057fe26-0900-4d73-97b0-32481c14031e",
   "source_id": "af89943b-ece9-4c7a-a0d6-4e39bc78faf2"
