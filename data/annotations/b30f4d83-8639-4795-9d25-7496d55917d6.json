@@ -1,5 +1,77 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 2,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer brings an X handshape (index finger extended at mcp, fully flexed at dip and pip) to contact the ipsilateral cheek."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "onset",
+          "category": "temporal breakdown"
+        },
+        {
+          "tag": "handshape",
+          "category": "parameter"
+        },
+        {
+          "tag": "location",
+          "category": "parameter"
+        }
+      ],
+      "uuid": "58d966bc-ef22-4992-b2ff-d1893242987d"
+    },
+    {
+      "start_time": 1,
+      "end_time": 3,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer supinates forearm twice."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "supination",
+          "category": "movement type"
+        }
+      ],
+      "uuid": "1126e9e7-b280-4677-a150-244de4d7c953"
+    },
+    {
+      "start_time": 2,
+      "end_time": 3,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer returns articulators to rest."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "offset - temporal breakdown",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "a21e4b1e-3184-4fde-b4fc-a87577d5bbf0"
+    }
+  ],
   "set": "Default",
   "event_id": "32ab19b7-36af-46ac-b021-32c3e7fc38b0",
   "source_id": "59b9ac22-960d-4711-bce7-f38c015535f6"
