@@ -1,0 +1,14 @@
+{
+  "content": [],
+  "created_at": "2026-12-19T00:04:08.386Z",
+  "created_by": "ehartz01",
+  "title": "CRACKER",
+  "slug": "cracker",
+  "updated_at": "2026-12-19T00:04:08.386Z",
+  "updated_by": "ehartz01",
+  "autogenerate": {
+    "enabled": true,
+    "type": "event",
+    "type_id": "fb635490-fc67-4de0-8321-f638048961ce"
+  }
+}

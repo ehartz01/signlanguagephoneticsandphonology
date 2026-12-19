@@ -1,0 +1,14 @@
+{
+  "content": [],
+  "created_at": "2026-12-19T00:04:08.165Z",
+  "created_by": "ehartz01",
+  "title": "CHEESE",
+  "slug": "cheese",
+  "updated_at": "2026-12-19T00:04:08.165Z",
+  "updated_by": "ehartz01",
+  "autogenerate": {
+    "enabled": true,
+    "type": "event",
+    "type_id": "148169ae-2efc-4ca5-b28e-6eac13258ea3"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "audiovisual_files": {
+    "f51c3a42-7126-43df-835d-3359d300e1a4": {
+      "label": "Protactile Linguistics",
+      "is_offline": false,
+      "file_type": "Video",
+      "file_url": "https://www.youtube.com/watch?v=vfICNTq6ITY",
+      "duration": 2661
+    }
+  },
+  "auto_generate_web_page": true,
+  "citation": "Clark, J. L., & Nuccio, J. B. (2020). Protactile Linguistics: Discussing recent research findings. Journal of American Sign Languages and Literatures. https://www.youtube.com/watch?v=vfICNTq6ITY",
+  "label": "Protactile Linguistics",
+  "description": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "Jelica Nuccio and John Lee Clark discuss recent research on protactile language."
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-12-19T00:04:06.700Z",
+  "created_by": "ehartz01",
+  "updated_at": "2026-12-19T00:04:06.700Z",
+  "updated_by": "ehartz01"
+}

@@ -1,0 +1,28 @@
+{
+  "audiovisual_files": {
+    "6074eacf-ac43-4175-9c46-2d59d09beae8": {
+      "label": "THINGS",
+      "is_offline": false,
+      "file_type": "Video",
+      "file_url": "https://www.youtube.com/watch?v=-EEllUY3uf4",
+      "duration": 4
+    }
+  },
+  "auto_generate_web_page": true,
+  "citation": "ASL University (Lifeprint), \"THINGS\", YouTube, https://www.youtube.com/watch?v=-EEllUY3uf4",
+  "label": "THINGS",
+  "description": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "THINGS: one half of an orientation minimal pair."
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-12-19T00:04:06.700Z",
+  "created_by": "ehartz01",
+  "updated_at": "2026-12-19T00:04:06.700Z",
+  "updated_by": "ehartz01"
+}

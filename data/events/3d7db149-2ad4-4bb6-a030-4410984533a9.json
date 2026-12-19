@@ -1,0 +1,28 @@
+{
+  "audiovisual_files": {
+    "9fd75ad3-8b22-4b8d-83d7-8b1fda1f37dd": {
+      "label": "TABLE",
+      "is_offline": false,
+      "file_type": "Video",
+      "file_url": "https://youtu.be/-Z1DH6AiqZo",
+      "duration": 12
+    }
+  },
+  "auto_generate_web_page": true,
+  "citation": "Hochgesang, J. A., Crasborn, O., & Lillo-Martin, D. (2026 (2017–2026)). ASL Signbank. https://aslsignbank.com. https://doi.org/10.6084/m9.figshare.9741788 Sign: https://aslsignbank.com/dictionary/gloss/661.html. Slowed copy reposted with permission; CC BY-NC-SA 4.0.",
+  "label": "TABLE",
+  "description": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "TABLE from ASL Signbank (https://aslsignbank.com/dictionary/gloss/661.html), slowed to 12 seconds."
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-12-19T00:04:06.700Z",
+  "created_by": "ehartz01",
+  "updated_at": "2026-12-19T00:04:06.700Z",
+  "updated_by": "ehartz01"
+}

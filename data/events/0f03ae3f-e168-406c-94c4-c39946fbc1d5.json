@@ -1,0 +1,28 @@
+{
+  "audiovisual_files": {
+    "1ec9eb68-ae45-4c01-8975-50838fb1c793": {
+      "label": "ONION",
+      "is_offline": false,
+      "file_type": "Video",
+      "file_url": "https://www.youtube.com/watch?v=Ijbgu7nxdAc",
+      "duration": 3
+    }
+  },
+  "auto_generate_web_page": true,
+  "citation": "ASL University (Lifeprint), \"ONION\", YouTube, https://www.youtube.com/watch?v=Ijbgu7nxdAc",
+  "label": "ONION",
+  "description": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "ONION: one half of a location minimal pair."
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-12-19T00:04:06.700Z",
+  "created_by": "ehartz01",
+  "updated_at": "2026-12-19T00:04:06.700Z",
+  "updated_by": "ehartz01"
+}

@@ -1,0 +1,28 @@
+{
+  "audiovisual_files": {
+    "f66f90b1-c450-40a9-bcab-f75940512f53": {
+      "label": "RED",
+      "is_offline": false,
+      "file_type": "Video",
+      "file_url": "https://www.youtube.com/watch?v=lDBvf8SoQuc",
+      "duration": 3
+    }
+  },
+  "auto_generate_web_page": true,
+  "citation": "ASL University (Lifeprint), \"RED\", YouTube, https://www.youtube.com/watch?v=lDBvf8SoQuc",
+  "label": "RED",
+  "description": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "RED: one half of a handshape minimal pair."
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-12-19T00:04:06.700Z",
+  "created_by": "ehartz01",
+  "updated_at": "2026-12-19T00:04:06.700Z",
+  "updated_by": "ehartz01"
+}

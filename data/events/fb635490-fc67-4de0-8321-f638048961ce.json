@@ -1,0 +1,28 @@
+{
+  "audiovisual_files": {
+    "a8c7ac10-ad00-4719-a66d-3d6419b9ba0a": {
+      "label": "CRACKER",
+      "is_offline": false,
+      "file_type": "Video",
+      "file_url": "https://youtu.be/dMwv9_vdL8o",
+      "duration": 12
+    }
+  },
+  "auto_generate_web_page": true,
+  "citation": "Hochgesang, J. A., Crasborn, O., & Lillo-Martin, D. (2026 (2017–2026)). ASL Signbank. https://aslsignbank.com. https://doi.org/10.6084/m9.figshare.9741788 Sign: https://aslsignbank.com/dictionary/gloss/647.html. Slowed copy reposted with permission; CC BY-NC-SA 4.0.",
+  "label": "CRACKER",
+  "description": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "CRACKER from ASL Signbank (https://aslsignbank.com/dictionary/gloss/647.html), slowed to 12 seconds."
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-12-19T00:04:06.700Z",
+  "created_by": "ehartz01",
+  "updated_at": "2026-12-19T00:04:06.700Z",
+  "updated_by": "ehartz01"
+}

@@ -1,0 +1,14 @@
+{
+  "content": [],
+  "created_at": "2026-12-19T00:04:08.123Z",
+  "created_by": "ehartz01",
+  "title": "APPLE",
+  "slug": "apple",
+  "updated_at": "2026-12-19T00:04:08.123Z",
+  "updated_by": "ehartz01",
+  "autogenerate": {
+    "enabled": true,
+    "type": "event",
+    "type_id": "32ab19b7-36af-46ac-b021-32c3e7fc38b0"
+  }
+}

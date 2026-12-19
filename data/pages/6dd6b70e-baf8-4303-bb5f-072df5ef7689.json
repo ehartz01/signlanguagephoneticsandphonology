@@ -1,0 +1,14 @@
+{
+  "content": [],
+  "created_at": "2026-12-19T00:04:08.849Z",
+  "created_by": "ehartz01",
+  "title": "THINGS",
+  "slug": "things",
+  "updated_at": "2026-12-19T00:04:08.849Z",
+  "updated_by": "ehartz01",
+  "autogenerate": {
+    "enabled": true,
+    "type": "event",
+    "type_id": "b88d21b3-cabe-4f88-bdac-4ea09252ebb5"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "audiovisual_files": {
+    "85c85609-f9ec-47b6-b1f2-5cce423f027b": {
+      "label": "CHURCH",
+      "is_offline": false,
+      "file_type": "Video",
+      "file_url": "https://www.youtube.com/watch?v=MrQpEWyELqo",
+      "duration": 3
+    }
+  },
+  "auto_generate_web_page": true,
+  "citation": "ASL University (Lifeprint), \"CHURCH\", YouTube, https://www.youtube.com/watch?v=MrQpEWyELqo",
+  "label": "CHURCH",
+  "description": [
+    {
+      "type": "paragraph",
+      "children": [
+        {
+          "text": "CHURCH: one half of a movement minimal pair."
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-12-19T00:04:06.700Z",
+  "created_by": "ehartz01",
+  "updated_at": "2026-12-19T00:04:06.700Z",
+  "updated_by": "ehartz01"
+}

@@ -1,0 +1,14 @@
+{
+  "content": [],
+  "created_at": "2026-12-19T00:04:08.668Z",
+  "created_by": "ehartz01",
+  "title": "RAISE-UP",
+  "slug": "raise-up",
+  "updated_at": "2026-12-19T00:04:08.668Z",
+  "updated_by": "ehartz01",
+  "autogenerate": {
+    "enabled": true,
+    "type": "event",
+    "type_id": "dead7f66-bcca-478d-a79e-da98d9c10eb5"
+  }
+}

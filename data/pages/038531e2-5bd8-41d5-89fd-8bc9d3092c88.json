@@ -1,0 +1,14 @@
+{
+  "content": [],
+  "created_at": "2026-12-19T00:04:08.423Z",
+  "created_by": "ehartz01",
+  "title": "DIE",
+  "slug": "die",
+  "updated_at": "2026-12-19T00:04:08.423Z",
+  "updated_by": "ehartz01",
+  "autogenerate": {
+    "enabled": true,
+    "type": "event",
+    "type_id": "65b2e65f-ccb6-49ec-9396-0c44889644e9"
+  }
+}
