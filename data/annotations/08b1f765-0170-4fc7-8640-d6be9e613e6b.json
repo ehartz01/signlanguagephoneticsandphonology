@@ -1,5 +1,73 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 4,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer moves articulators to initial position by flexing shoulders, flexing elbows, pronating forearms, and slightly hyperextending wrist."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "onset",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "d21dcbb6-14da-4dde-a4e9-60468bba5aac"
+    },
+    {
+      "start_time": 3,
+      "end_time": 7,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer flexes wrists twice."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "stroke",
+          "category": "temporal breakdown"
+        },
+        {
+          "tag": "flexion",
+          "category": "movement type"
+        }
+      ],
+      "uuid": "a5bfeddd-2457-4799-9849-2d5487a74ee2"
+    },
+    {
+      "start_time": 7,
+      "end_time": 12,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer moves hands back to rest"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "offset - temporal breakdown",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "c06decb0-d99f-4165-b6d1-0a06a03cea14"
+    }
+  ],
   "set": "Default",
   "event_id": "93268f6c-f3a8-4a9d-a1a7-2281f4004e51",
   "source_id": "c5286c70-9561-49f3-add2-6bf577ec20bc"
