@@ -1,5 +1,93 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 4,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer moves articulators to initial position by pronating dominant forearm and supinating nondominant forearm (and flexing both shoulders)."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "shoulder flexion",
+          "category": "movement type"
+        },
+        {
+          "tag": "pronation",
+          "category": "movement type"
+        },
+        {
+          "tag": "supination",
+          "category": "movement type"
+        },
+        {
+          "tag": "onset",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "9a41412c-f7ba-4bdc-ba5d-ac814a4d4660"
+    },
+    {
+      "start_time": 3,
+      "end_time": 7,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer performs sign by external shoulder rotation and supination of dominant arm and internal shoulder rotation and pronation of nondominant arm."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "pronation",
+          "category": "movement type"
+        },
+        {
+          "tag": "supination",
+          "category": "movement type"
+        },
+        {
+          "tag": "internal rotation",
+          "category": "movement type"
+        },
+        {
+          "tag": "external rotation",
+          "category": "movement type"
+        }
+      ],
+      "uuid": "3ffe8907-ffe7-4a5b-90cc-344e886d33e5"
+    },
+    {
+      "start_time": 6,
+      "end_time": 12,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer returns articulators to rest."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "offset - temporal breakdown",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "bd47b6de-92be-4793-886f-521b23ea1098"
+    }
+  ],
   "set": "Default",
   "event_id": "65b2e65f-ccb6-49ec-9396-0c44889644e9",
   "source_id": "2ea30823-7198-4082-b6eb-7979c52f3c77"
