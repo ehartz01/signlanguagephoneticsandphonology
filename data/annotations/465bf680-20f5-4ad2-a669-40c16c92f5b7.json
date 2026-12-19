@@ -1,5 +1,27 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 3,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "The signer's hand has all fingers extended and adducted (B handshape). Palm is facing down (forearm is pronated) and extended fingers face out. The hand moves down twice while moving ipsilaterally."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "minimal pair",
+          "category": "phonology"
+        }
+      ],
+      "uuid": "d5793cdc-525b-4db4-8776-cceca98d0537"
+    }
+  ],
   "set": "Default",
   "event_id": "0323b060-ec2e-4c2f-989a-ba4a74b31a92",
   "source_id": "5b9a299a-3e5e-404f-9c0e-cea98df1cf27"
