@@ -1,5 +1,39 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 2,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer moves C hand to contact back of nondominant hand. Signer moves dominant hand in a circle in the transverse plane while maintaining contact."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "onset",
+          "category": "temporal breakdown"
+        },
+        {
+          "tag": "movement",
+          "category": "parameter"
+        },
+        {
+          "tag": "location",
+          "category": "parameter"
+        },
+        {
+          "tag": "handshape",
+          "category": "parameter"
+        }
+      ],
+      "uuid": "73bb2702-5e19-41fb-bad6-3c6bc4eca381"
+    }
+  ],
   "set": "Default",
   "event_id": "9b489a37-3ac3-42ca-b3c2-17c20584298b",
   "source_id": "c3cdb6cb-b55a-40d1-ae15-e2404e737c67"
