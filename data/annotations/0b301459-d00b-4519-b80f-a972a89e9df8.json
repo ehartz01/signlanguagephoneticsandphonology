@@ -1,5 +1,35 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 3,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer moves extended index finger to contact under mouth, then flex dip and pip joints while while extending shoulder and elbow to create path movement downward and away from mouth."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "handshape",
+          "category": "parameter"
+        },
+        {
+          "tag": "location",
+          "category": "parameter"
+        },
+        {
+          "tag": "movement",
+          "category": "parameter"
+        }
+      ],
+      "uuid": "64612a0e-f384-48fd-b615-12ee876d5295"
+    }
+  ],
   "set": "Default",
   "event_id": "ae9959cf-cc06-4a55-8da9-5f30d38fb267",
   "source_id": "f66f90b1-c450-40a9-bcab-f75940512f53"
