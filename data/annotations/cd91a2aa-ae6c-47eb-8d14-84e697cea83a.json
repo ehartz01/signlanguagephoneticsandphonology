@@ -1,5 +1,108 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 4,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer brings articulators into initial configuration by flexing nondominant shoulder and elbow with internal rotation and shoulder adduction."
+            },
+            {
+              "type": "line-break",
+              "children": [
+                {
+                  "text": ""
+                }
+              ]
+            },
+            {
+              "text": "Dominant shoulder has slightly less flexion and similar internal rotation. Elbow is also flexed. "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "shoulder flexion",
+          "category": "movement type"
+        },
+        {
+          "tag": "shoulder adduction",
+          "category": "movement type"
+        },
+        {
+          "tag": "elbow flexion",
+          "category": "movement type"
+        },
+        {
+          "tag": "internal rotation",
+          "category": "movement type"
+        },
+        {
+          "tag": "onset",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "7abfb137-ab28-4e13-8933-c3718b6246d0"
+    },
+    {
+      "start_time": 3,
+      "end_time": 8,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Main stroke of sign is performed with anticipatory hyperextension of wrist with slight external rotation before internal rotation and flexing of wrist to make contact with nondominant elbow. The sequence is repeated once. "
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "hyperextension",
+          "category": "movement type"
+        },
+        {
+          "tag": "wrist flexion",
+          "category": "movement type"
+        },
+        {
+          "tag": "external rotation",
+          "category": "movement type"
+        },
+        {
+          "tag": "internal rotation",
+          "category": "movement type"
+        }
+      ],
+      "uuid": "43726c0d-24b0-412f-a472-798e479db3b5"
+    },
+    {
+      "start_time": 7,
+      "end_time": 12,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer returns articulators to rest."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "offset - temporal breakdown",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "bac32af1-4fda-4a65-8f34-e8a47433bece"
+    }
+  ],
   "set": "Default",
   "event_id": "fb635490-fc67-4de0-8321-f638048961ce",
   "source_id": "a8c7ac10-ad00-4719-a66d-3d6419b9ba0a"
