@@ -1,5 +1,77 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 4,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer brings articulators into initial configuration."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "onset",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "3bc5645a-74a1-4e25-9766-bcad59c9f778"
+    },
+    {
+      "start_time": 3,
+      "end_time": 7,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer flexes elbow of dominant arm."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "stroke",
+          "category": "temporal breakdown"
+        },
+        {
+          "tag": "flexion",
+          "category": "movement type"
+        },
+        {
+          "tag": "elbow flexion",
+          "category": "movement type"
+        }
+      ],
+      "uuid": "0d69f9a3-4a0d-4628-a338-d0cc118131d0"
+    },
+    {
+      "start_time": 6,
+      "end_time": 11,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer returns articulators to rest."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "offset - temporal breakdown",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "2eaf0e01-670b-4e00-8de7-3a796ff941c2"
+    }
+  ],
   "set": "Default",
   "event_id": "7ebc8fb6-e609-4cfb-bcf9-9b6e944148b4",
   "source_id": "d0047f3c-7721-4f48-9ad2-72e1eeb7a296"
