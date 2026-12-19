@@ -1,5 +1,38 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 2,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer brings X handshape to contact right zygomatic bone."
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "1972c1b5-db5f-401d-b6a2-1ded7e64e274"
+    },
+    {
+      "start_time": 1,
+      "end_time": 3,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer supinates forearm twice."
+            }
+          ]
+        }
+      ],
+      "tags": [],
+      "uuid": "8069003f-aa8e-44b9-827e-909975d3abe8"
+    }
+  ],
   "set": "Default",
   "event_id": "0f03ae3f-e168-406c-94c4-c39946fbc1d5",
   "source_id": "1ec9eb68-ae45-4c01-8975-50838fb1c793"
