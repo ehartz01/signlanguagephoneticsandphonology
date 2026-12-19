@@ -1,5 +1,276 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 236,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Theme: Introduction to protactile. Jelica Nuccio and John Lee Clark introduce themselves and protactile, the tactile language of DeafBlind communities, and frame the research findings they will share. [First pass from the video's chapter marker; check against the signing.]"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "introduction",
+          "category": "theme"
+        },
+        {
+          "tag": "protactile",
+          "category": "protactile topic"
+        },
+        {
+          "tag": "DeafBlind community",
+          "category": "protactile topic"
+        }
+      ],
+      "uuid": "0c960f7f-2d38-4f81-9ecb-f07c6a8803b9"
+    },
+    {
+      "start_time": 235,
+      "end_time": 402,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Theme: Contact space vs. air space. Contrasts signing in contact space (on and between the bodies of signer and addressee) with signing in air space, which the captions describe as empty space with nothing to ground it. Example given: a cup overflowing with water. [First pass; check.]"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "contact vs air space",
+          "category": "theme"
+        },
+        {
+          "tag": "contact space",
+          "category": "protactile topic"
+        },
+        {
+          "tag": "phonology",
+          "category": "protactile topic"
+        }
+      ],
+      "uuid": "c61c4b7c-030e-49dd-9c7c-a4e46d195eb0"
+    },
+    {
+      "start_time": 401,
+      "end_time": 742,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Theme: Lexicon framework. Applies a core vs. non-core lexicon framework (Brentari & Padden) to protactile, describing a protactile core vocabulary and how signs in different categories pattern differently. [First pass; check.]"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "lexicon framework",
+          "category": "theme"
+        },
+        {
+          "tag": "lexicon",
+          "category": "protactile topic"
+        },
+        {
+          "tag": "core vocabulary",
+          "category": "protactile topic"
+        }
+      ],
+      "uuid": "84876a8a-e41b-4973-a6ab-bca8670613a8"
+    },
+    {
+      "start_time": 741,
+      "end_time": 939,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Theme: Spatial vocabulary. How protactile expresses location and spatial relations through contact with the addressee's body and hands. [First pass from chapter title only; check.]"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "spatial vocabulary",
+          "category": "theme"
+        },
+        {
+          "tag": "spatial language",
+          "category": "protactile topic"
+        },
+        {
+          "tag": "contact space",
+          "category": "protactile topic"
+        }
+      ],
+      "uuid": "1f03f90b-af26-4852-bcff-9b67752cfa92"
+    },
+    {
+      "start_time": 938,
+      "end_time": 1322,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Theme: Four-hand analysis. Analyses signs as made with four hands, the signer's and the addressee's, both contributing to articulation (compare Edwards & Brentari 2020, Feeling Phonology). [First pass; check.]"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "four-hand analysis",
+          "category": "theme"
+        },
+        {
+          "tag": "articulators",
+          "category": "protactile topic"
+        },
+        {
+          "tag": "phonology",
+          "category": "protactile topic"
+        }
+      ],
+      "uuid": "f01a123c-3f6c-436a-9150-61b4f8594206"
+    },
+    {
+      "start_time": 1321,
+      "end_time": 1501,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Theme: Co-creation in protactile. Meaning is produced jointly by signer and addressee rather than sent one way. [First pass from chapter title; check.]"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "co-creation",
+          "category": "theme"
+        },
+        {
+          "tag": "interaction",
+          "category": "protactile topic"
+        }
+      ],
+      "uuid": "f2d0b54f-3ffb-42df-a95f-9cbe3e70f632"
+    },
+    {
+      "start_time": 1500,
+      "end_time": 1681,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Theme: Research statistics. Presents counts and figures from the research data. [First pass from chapter title; add the specific numbers after watching.]"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "research statistics",
+          "category": "theme"
+        },
+        {
+          "tag": "research methods",
+          "category": "protactile topic"
+        }
+      ],
+      "uuid": "3c112a5c-50fc-414c-9248-c84457852037"
+    },
+    {
+      "start_time": 1680,
+      "end_time": 1891,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Theme: Units of grammar. Discusses which grammatical units are found in protactile. [First pass from chapter title; check.]"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "units of grammar",
+          "category": "theme"
+        },
+        {
+          "tag": "grammar",
+          "category": "protactile topic"
+        }
+      ],
+      "uuid": "8421ea56-4262-44a0-8833-b24f0042d294"
+    },
+    {
+      "start_time": 1890,
+      "end_time": 2246,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Theme: Implications and impact. What the findings mean for DeafBlind people, interpreters and linguistics. [First pass from chapter title; check.]"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "implications and impact",
+          "category": "theme"
+        },
+        {
+          "tag": "language and community",
+          "category": "protactile topic"
+        }
+      ],
+      "uuid": "85ac5b08-3726-4e78-826a-5995abd2a6bc"
+    },
+    {
+      "start_time": 2246,
+      "end_time": 2661,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Theme: Education and conclusion. Educational implications and closing remarks. [First pass from chapter title; check.]"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "education and conclusion",
+          "category": "theme"
+        },
+        {
+          "tag": "education",
+          "category": "protactile topic"
+        }
+      ],
+      "uuid": "70d3819d-4405-474e-b1c6-2b6458901a2b"
+    }
+  ],
   "set": "Default",
   "event_id": "93d13f7d-374c-4372-847d-c4b08927fdd6",
   "source_id": "f51c3a42-7126-43df-835d-3359d300e1a4"
