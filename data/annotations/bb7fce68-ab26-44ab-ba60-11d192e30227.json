@@ -1,5 +1,77 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 0,
+      "end_time": 5,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer moves articulators to initial position by flexing shoulder and pronating forearms."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "onset",
+          "category": "temporal breakdown"
+        }
+      ],
+      "uuid": "62dc8789-e46d-412f-9a21-2acf461d44a6"
+    },
+    {
+      "start_time": 4,
+      "end_time": 7,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer performs sign by external rotation and supination."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "stroke",
+          "category": "temporal breakdown"
+        },
+        {
+          "tag": "supination",
+          "category": "movement type"
+        },
+        {
+          "tag": "external rotation",
+          "category": "movement type"
+        }
+      ],
+      "uuid": "8ebd98c1-af33-4c02-a889-87702af471b9"
+    },
+    {
+      "start_time": 6,
+      "end_time": 12,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Signer returns articulators to rest by extending shoulders."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "tag": "shoulder extension",
+          "category": "movement type"
+        }
+      ],
+      "uuid": "2e5d2deb-819c-4e58-b3e2-6d11a18fbfd5"
+    }
+  ],
   "set": "Default",
   "event_id": "a902b063-a13b-4b4b-93f7-12851f073308",
   "source_id": "66e5e044-afec-46f1-b3e8-96b3417440f6"
